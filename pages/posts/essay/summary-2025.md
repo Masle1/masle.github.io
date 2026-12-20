@@ -25,7 +25,7 @@ cover: https://testingcf.jsdelivr.net/gh/masle1/p@main/img/voyage-2025/backgroud
  id="1878131516"
  server="netease"
  type="song"
- autoplay="true"
+ autoplay="false"
  theme="#C20C0C">
 </meting-js>
 

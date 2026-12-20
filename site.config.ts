@@ -13,7 +13,8 @@ export default defineSiteConfig({
     name: 'Masle',
     avatar:'https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg',
     status: {
-      emoji: '🫡',
+      emoji: '🌞',
+      message: 'Every cloud has a silver lining.',
     },
   },
   mediumZoom: { enable: true },
