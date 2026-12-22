@@ -4,6 +4,9 @@ export default defineThemeConfig({
   banner: {
     enable: true,
     title: ['Masle','的','小','客','栈'],
+    grid: { enable: true, fade: true, interactive: true },
+    prologue: 'grouped',
+    navStyle: 'glass',
     cloud: {
       enable: true,
     },
@@ -39,7 +42,7 @@ export default defineThemeConfig({
       icon: 'i-ri-notification-2-line',
       color: 'dodgerblue',
     },
-  ],
+  ],  
   bg_image: {
     enable: true,
     url: "https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/background.jpg",	// 白日模式背景
