@@ -1,5 +1,6 @@
 import { defineThemeConfig } from 'valaxy-theme-yun'
 
+
 export default defineThemeConfig({
   banner: {
     enable: true,

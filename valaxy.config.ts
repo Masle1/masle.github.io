@@ -11,6 +11,16 @@ const safelist = [
   'i-ri-home-line',
 ]
 
+const colors = ['purple', 'green', 'blue', 'dark']
+colors.forEach((c) => {
+  safelist.push(...[
+    `border-${c}-300`,
+    `text-${c}-600`,
+    `hover:bg-${c}-600`,
+    `dark:text-${c}-300`,
+    `focus:ring-${c}-300`,
+  ])
+})
 
 /**
  * User Config
@@ -20,6 +30,11 @@ export default defineValaxyConfig<UserThemeConfig>({
 
   theme: 'yun',
   
+
+  themeConfig: {
+    type: 'nimbo', // 或 'strato'
+  },
+
 
   siteConfig: {
     // 启用评论
@@ -37,16 +52,7 @@ export default defineValaxyConfig<UserThemeConfig>({
 
 
   unocss: {
-    shortcuts: [
-      {
-        'bg-base': 'bg-white dark:bg-black',
-        'color-base': 'text-black dark:text-white',
-        'border-base': 'border-[#8884]',
-      },
-    ],
-    rules: [
-      ['theme-text', { color: '#4b4b4b' }],
-    ],
+    safelist,
   },
 })
 
