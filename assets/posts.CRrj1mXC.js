@@ -1,0 +1,1 @@
+import{t as e}from"./YunFooter.DVJl8PYN.js";import{t}from"./YunPostList.jjXpkNlV.js";import{K as n,T as r,p as i,t as a,v as o,x as s}from"./framework.B-sT-kZ7.js";var c={},l={class:`mt-37 mb-4`},u=a(c,[[`render`,function(a,c){let u=t,d=e;return n(),s(i,null,[o(`div`,l,[r(u)]),r(d)],64)}]]);export{u as default};

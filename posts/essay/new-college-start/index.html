@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{margin:0;opacity:0!important}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  var observer = new MutationObserver(check);
+  var timer = maxDuration ? setTimeout(reveal, maxDuration) : void 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    observer.disconnect();
+    clearTimeout(timer);
+    document.removeEventListener("load", check, true);
+    removeEventListener("load", reveal);
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    if (!document.body) return;
+    var links = document.head.querySelectorAll('link[rel~="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      if (!link.disabled && !link.sheet) return;
+    }
+    reveal();
+  }
+  observer.observe(document.documentElement, { childList: true });
+  observer.observe(document.head, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["media", "rel", "disabled"]
+  });
+  document.addEventListener("load", check, true);
+  addEventListener("load", reveal);
+})(5000)</script>
+    <script>
+    (function() {
+      var fallback = "zh-CN";
+      var supported = ["zh-CN", "en"];
+      var stored = '';
+      try { stored = localStorage.getItem('valaxy-locale') || ''; } catch (e) {}
+      var normalized = stored.trim().toLowerCase();
+      var matched = supported.find(function(lang) { return lang.toLowerCase() === normalized; });
+      document.documentElement.setAttribute('lang', matched || fallback);
+    })();
+    </script>
+    
+  <script type="module" crossorigin src="/assets/index.BFHc4cUz.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.B-sT-kZ7.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.BIq5bKGu.js">
+  <link rel="modulepreload" crossorigin href="/assets/dist.DgAyhB0d.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.BtbtbAvF.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.B60lQs3H.js">
+  <link rel="modulepreload" crossorigin href="/assets/vue.BT5UveGE.B7gfdAqw.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.CLqvhOZf.js">
+  <link rel="modulepreload" crossorigin href="/assets/client.K2mB9bS_.js">
+  <link rel="modulepreload" crossorigin href="/assets/module.Dghhedrs.js">
+  <link rel="modulepreload" crossorigin href="/assets/composables.DYkIY05D.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+  <link rel="modulepreload" crossorigin href="/assets/utils.Dfli6ys4.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+  <link rel="modulepreload" crossorigin href="/assets/sanitize.DgVZ_sV9.js">
+  <link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+  <link rel="modulepreload" crossorigin href="/assets/Primitive.3GDtowCH.js">
+  <link rel="modulepreload" crossorigin href="/assets/Teleport.BRa1Fu5a.js">
+  <link rel="modulepreload" crossorigin href="/assets/useForwardProps.BlITAEU3.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.B1y9exGg.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.CoM5tMve.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.2BhPXv4X.css">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+<link rel="modulepreload" crossorigin href="/assets/post.DOhYolYU.js">
+<link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+<link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCollectionMobile.CCuSPRwe.js">
+<link rel="modulepreload" crossorigin href="/assets/new-college-start.Czwya0WU.js">
+<link rel="modulepreload" crossorigin href="/assets/ValaxyMain.DOunL6zO.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPageHeader.j0ZbMxrG.js">
+<link rel="modulepreload" crossorigin href="/assets/localMenu.DGHUFyLd.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPostMeta.ChaCErH4.js">
+<link rel="modulepreload" crossorigin href="/assets/YunComment.Bnn1GBbM.js">
+<link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+<link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高考结束，再启航 - Masle的小客栈</title>
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="距离上次更新博客已经过去一年多了，7月25号收到了大学录取通知书就想着是时候更新一下博客了。">
+<meta property="og:description" content="距离上次更新博客已经过去一年多了，7月25号收到了大学录取通知书就想着是时候更新一下博客了。">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="Masle的小客栈">
+<meta property="og:title" content="高考结束，再启航">
+<meta property="og:image" content="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/dxtzs.jpg">
+<meta property="og:image:alt" content="高考结束，再启航">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://masle.top/posts/essay/new-college-start">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="距离上次更新博客已经过去一年多了，7月25号收到了大学录取通知书就想着是时候更新一下博客了。">
+<meta name="twitter:image" content="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/dxtzs.jpg">
+<meta name="twitter:title" content="高考结束，再启航">
+<link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png" type="image/png">
+<meta name="generator" content="Valaxy 1.7.1">
+<link rel="alternate" type="application/rss+xml" title="Masle的小客栈" href="https://masle.top/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Masle的小客栈" href="https://masle.top/atom.xml">
+<link rel="canonical" href="https://masle.top/posts/essay/new-college-start">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu is-nimbo-nav z-$yun-z-nav-menu fixed bg-transparent" data-v-b3c365ba><!--  --><div class="inline-flex justify-start items-center flex-1 gap-1" data-v-b3c365ba><button type="button" class="vt-hamburger menu-btn sidebar-toggle yun-action-btn leading-4 lg:hidden!" aria-label="mobile navigation" aria-expanded="false" z="$yun-z-menu-btn" data-v-b3c365ba><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="首页" title="首页" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-home-4-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><div class="hidden lg:contents" data-v-b3c365ba><!--[--><a href="/posts/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="menu.posts" title="menu.posts" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-article-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/links/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="我的小伙伴们" title="我的小伙伴们" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-open-arm-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/sub/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="博客订阅及留言板" title="博客订阅及留言板" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-notification-2-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-b3c365ba><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-b3c365ba><!----><span class="font-light truncate">Masle的小客栈</span></div></div><div class="inline-flex justify-end items-center flex-1 gap-1" data-v-b3c365ba><!-- <template v-if="!app.isMobile && themeConfig.nav">
+        <template v-for="item in themeConfig.nav" :key="item.text">
+          <AppLink
+            v-if="'link' in item"
+            :to="item.link"
+            class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+            inline-flex cursor="pointer"
+            hover="bg-white/80 dark:bg-black/80"
+            z="$yun-z-menu-btn"
+          >
+            {{ item.text }}
+          </AppLink>
+          <template v-else-if="'items' in item" />
+        </template>
+      </template> --><button type="button" class="yun-action-btn hidden sm:inline-flex" title="切换语言" aria-label="切换语言" data-v-b3c365ba><div i-ri-translate class="transition transform" aria-hidden="true"></div></button><button type="button" class="yun-action-btn yun-toggle-dark" title="切换深色模式" aria-label="切换深色模式" data-v-b3c365ba><div i="ri-sun-line dark:ri-moon-line" aria-hidden="true"></div></button><!--[--><button type="button" class="yun-search-btn yun-action-btn popup-trigger" title="搜索" aria-label="搜索" aria-expanded="false"><svg class="yun-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="yun-search-icon-lens" cx="10.5" cy="10.5" r="7.5" transform="rotate(45 10.5 10.5)"></circle><line class="yun-search-icon-handle" x1="19" y1="19" x2="5" y2="5"></line><line class="yun-search-icon-cross" x1="19" y1="5" x2="5" y2="19"></line></svg></button><!----><!--]--></div></div><!--[--><!----><!----><!--]--><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><button type="button" class="back-to-top yun-icon-btn" aria-label="回到顶部" title="回到顶部" tabindex="-1" aria-hidden="true" style=""><div class="back-to-top-arrow" i-ri-arrow-up-s-line aria-hidden="true"></div></button><!--]--><!--[--><!--]--><!----><!--]--><div class="min-h-screen flex flex-col"><!----><div class="mt-12 md:mt-24 yun-layout-wrapper-content yun-layout-wrapper__content"><!--[--><div class="yun-layout-left gap-4 sticky top-$yun-margin-top w-80"><!--[--><!--[--><div class="yun-card flex-center overflow-hidden p-4 min-h-sm" flex="~ col gap-1" min-h="100px" bg="$va-c-bg-light" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="site-info gap-1 items-center text-center" flex="~ col" p="t-8"><a href="/about" class="site-author-avatar inline-flex-center"><div class="relative yun-author-avatar"><div class="absolute size-full avatar-bg bg-image-$yun-home-hero-image-background-image filter-blur-2xl op-30"></div><img class="rounded-full size-full bg-white dark:bg-white/20 p-1 m-0 absolute" src="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg" alt="avatar" width="100" height="100" fetchpriority="high"><span class="has-message site-author-status absolute"><span class="site-author-status-emoji">🌞</span><span class="site-author-status-msg-wrap"><span class="site-author-status-msg">Every cloud has a silver lining.</span></span></span></div></a><a href="/about" class="site-author-name font-black font-serif text-$va-c-text op-80 hover:op-100 flex-center">Masle</a><a href="/about/site" class="site-name text-lg leading-loose">Masle的小客栈</a><p class="site-subtitle block op-70" text="xs">Every cloud has a silver lining.</p><div class="site-description">一起向着未来奔跑和冒险吧</div></div><div class="yun-gradient-line my-3"></div><nav class="site-nav has-hover-pill" text-xl><span class="site-nav-hover-pill" style="width:0px;height:0px;transform:translate3d(0px, 0px, 0);" aria-hidden="true"></span><a href="/archives/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="归档" aria-label="归档"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-archive-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-archive-fill" aria-hidden="true"></div><span class="text-xs">归档</span></div><span class="count text-base">15</span></a><a href="/categories/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="分类" aria-label="分类"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-folder-2-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-folder-2-fill" aria-hidden="true"></div><span class="text-xs">分类</span></div><span class="count text-base">4</span></a><a href="/tags/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="标签" aria-label="标签"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-price-tag-3-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-price-tag-3-fill" aria-hidden="true"></div><span class="text-xs">标签</span></div><span class="count text-base">18</span></a></nav><!--[--><div class="yun-gradient-line my-3"></div><div class="links-of-author"><!--[--><a class="links-of-author-item yun-icon-btn" rel="noopener" href="/atom.xml" title="Atom" aria-label="Atom" target="_blank" style="color:orange;"><div class="i-ri-rss-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&amp;noverify=0" title="QQ 1848177368" aria-label="QQ 1848177368" target="_blank" style="color:#12B7F5;"><div class="i-ri-qq-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="http://music.163.com/m/user/home?id=550725539" title="网易云音乐" aria-label="网易云音乐" target="_blank" style="color:#C20C0C;"><div class="i-ri-netease-cloud-music-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://space.bilibili.com/389049232" title="哔哩哔哩" aria-label="哔哩哔哩" target="_blank" style="color:#FF8EB3;"><div class="i-ri-bilibili-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="mailto:Masle04@outlook.com" title="E-Mail" aria-label="E-Mail" target="_blank" style="color:#8E71C1;"><div class="i-ri-mail-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://www.travellings.cn/go.html" title="Travelling" aria-label="Travelling" target="_blank" style="color:var(--va-c-text);"><div class="i-ri-train-line icon" aria-hidden="true"></div></a><!--]--></div><!--]--><!--[--><div class="yun-gradient-line my-3"></div><div class="yun-sidebar-links links flex-center flex-wrap gap-1" data-v-340ed87f><!--[--><a href="/links/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="我的小伙伴们" aria-label="我的小伙伴们" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-open-arm-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><a href="/sub/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="博客订阅及留言板" aria-label="博客订阅及留言板" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-notification-2-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><!--]--></div><!--]--><!--]--></div><!----></div><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--]--><!--]--></div><!----><main class="yun-main lt-md:w-full" flex="~ center"><!--[--><div class="content w-full md:w-3xl lg:w-2xl xl:w-2xl 2xl:w-4xl" flex="~ col grow" p="lt-md:0"><div class="yun-card flex-center overflow-hidden yun-main-card" flex="col" min-h="100px" bg="$va-c-bg-light" m="0" data-v-c6fc646c><div class="valaxy-cover yun-cover h-64 md:h-sm" data-v-c6fc646c data-v-2989fe8f><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/dxtzs.jpg" alt="" class="valaxy-cover-image" width="640" height="360" loading="lazy" data-v-2989fe8f><!----></div><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="yun-reading-actions"><div data-yun-author-note-actions></div><!----></div><div class="mt-8 mb-4"><!--[--><header class="post-header" cover="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/dxtzs.jpg" data-v-c4f6c6d4><h1 class="post-title flex-center" p="2" text="center" font="serif bold" style="color:" data-v-c4f6c6d4><!--v-if--><span inline-flex class="leading-none" data-yun-vt-page-title="/posts/essay/new-college-start" data-v-c4f6c6d4>高考结束，再启航</span></h1></header><!--]--></div><!--[--><!--[--><!--[--><!--[--><!----><div flex="~ center" text="sm" class="post-meta-col post-meta gap-4"><div class="post-time flex items-center gap-4"><span class="posted-time inline-flex-center gap-1" title="发表于2023-07-28 11:25:07"><div class="inline-block" i-ri-calendar-line></div><time class="op-80">2023-07-28</time></span><!----></div><!--[--><span id="busuanzi_container_page_pv"> 本文总阅读量 <span id="busuanzi_value_page_pv"></span> 次 </span><!--]--><div class="inline-flex-center gap-4"><div class="inline-flex-center post-counter gap-4"><span class="word-count inline-flex-center gap-1" title="本文字数"><div class="inline-block" i-ri-file-word-line></div><span class="op-80">1.5k</span></span><span class="reading-time inline-flex-center gap-1" title="阅读时长"><div i-ri-timer-line></div><time class="op-80">7m</time></span></div><div class="inline-flex gap-4" text="sm" h="5"><!----><!----></div><!----><!----></div></div><!--]--><!----><div class="inline-flex mt-2" text="sm" py="1"><a href="/categories?category=%E7%AB%99%E9%95%BF%E7%9A%84%E5%B0%8F%E7%AC%94%E8%AE%B0" class="yun-post-badge post-category inline-flex-center text-xs" px-2 h="7" border rounded-full><div m="x-1" inline-flex i-ri-folder-2-line></div><span>站长的小笔记</span></a><span mx="2"></span><div class="post-tags inline-flex" items="center" gap="1" flex="wrap 1" justify="end"><!--[--><a href="/tags/?tag=%E6%97%B6%E5%85%89" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>时光</span></a><a href="/tags/?tag=%E9%AB%98%E8%80%83" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>高考</span></a><a href="/tags/?tag=%E5%A4%A7%E5%AD%A6" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>大学</span></a><!--]--></div></div><!--]--><!--]--><!--]--><div p="x-4 b-8" class="sm:px-6 md:px-10 lg:px-12 2xl:px-16" w="full"><!--[--><!--]--><!--[--><!-- <Transition appear> --><article class="markdown-body"><!--[--><!----><!----><!--[--><!--]--><!--[--><p>距离上次更新博客已经过去一年多了，7月25号收到了大学录取通知书就想着是时候更新一下博客了。</p><!-- more --><h2 id="高考" tabindex="-1">高考 <a class="header-anchor" href="#高考" aria-label="Permalink to &quot;高考&quot;">​</a></h2><p>高考在网上的加油视频中，在电视剧中好像都显得热热烈烈。但是在我度过高三的这一年每一天都是稀疏平常的，也正是因为习惯了这种平常才让我产生了高三这一年一晃眼就结束了的感觉。</p><!----><p>作为广东的新高考一卷考生，我当时的选科是物理化学政治。不少人听到这个选科都会感觉有点奇怪，怎么又文又理的。我其实也不太清楚我当时是怎么想的，可能是觉得我自己高三这一年会自觉背政治吧-0-事实上好像并没有。 <img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/biaoqing/xqfz.jpg" alt="心情复杂"> 不过值得庆幸的是，高三这一年遇到了十分负责的科任老师们。也感谢这一年来各位老师对我的照顾。 同时我最想感谢的是我的英语老师，我的英语高二升高三的时候只有七八十分。不过在英语老师系统式的复习下，考试基本能稳定在一百网上。今年的英语高考试卷我写完感觉很难，最后出来也有一百零多分。 如果没有补齐这个短板估计最后高考也不会取得比较理想的成绩。</p><hr><p>高三这一年，因为我的高中学校是走读的，而且我家离学校还特别远，下午放学的时候天都已经黑了。所以我是和yn在学校附近租了房子住的。 说起来我的高三可能算是过的比较轻松的，没有其他高考生那样起早贪黑的学习。我都是晚上十一点睡，早上七点醒的。而且中午我还要午睡半个小时。 同时高三这一年也时常和朋友们一起出去玩耍，缓解下压力。不然每天重复往复学校出租屋，除了学习就是睡觉的确实容易感到烦闷。值得庆贺的是，我们几个人基本都过了本科线。剩一个还差几分才能过本科线，不过他已经打算复读了。也祝他明年高考能取得更好的成绩。</p><p>我的高中在我的城市中算是排名不太靠前的那种，能过本科线已经算是在学校在排名比较靠前的了。也算是不辜负了高中三年的培育。</p><p>好像说了这么多还没把我的高考成绩放出来-0-</p><figure><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/gkcj.jpg" alt="高考成绩" loading="lazy" decoding="async"></figure><p>高三那年定的目标刚好就是定的五百，收到成绩的时候我还有点怀疑。毕竟高二升高三那年的期末考我也才只有三百八九分。不过高兴归高兴，同时也把自己卡在了尴尬的分数。</p><h2 id="志愿及录取" tabindex="-1">志愿及录取 <a class="header-anchor" href="#志愿及录取" aria-label="Permalink to &quot;志愿及录取&quot;">​</a></h2><!----><h3 id="志愿" tabindex="-1">志愿 <a class="header-anchor" href="#志愿" aria-label="Permalink to &quot;志愿&quot;">​</a></h3><p>我这个分数段属于是在公办本科与民办本科的分界线，如果上公办本科的话专业就没得选了，如果上民办本科又面临着高额的学费。 权衡利弊之下，我家里还是觉得选个好点的专业比较重要，而且这分数能进个非常不错的民办学校。 所以大家还是多考二十分吧wwwwww,毕竟这二十分可以替家里省下近15w啊。 最后我的志愿填报就填了几个公办好一点的专业碰碰运气，然后就把珠海科技学院接在后面。然后再多加几个民办保底。</p><hr><h3 id="录取" tabindex="-1">录取 <a class="header-anchor" href="#录取" aria-label="Permalink to &quot;录取&quot;">​</a></h3><p>不出意外，在出投档线的时候，我马上去对了一下，刚好就是珠海科技学院(下面简称珠科)。同时也在7月20号收到了珠科的录取短信，同时查询完专业刚好是自己的第一志愿。 <img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/lqdx.jpg" alt="录取通知短信"> 在收到录取短信的五天后，也就是7月25号。我收到了珠科的录取通知书。<s>（不对应该叫做录取通知盒）</s> 不得不说的是珠科的速度确实比其他学校快了不少。 <img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/biaoqing/jldr.jpg" alt="丢人过程"> 下面给你们看看珠科的录取通知大礼包 <img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/tzsdlb.jpg" alt="录取通知礼包"> 不得不说还是很豪华的，<s>内心：学费也挺豪华的emmmm一年3.4w</s></p><hr><p>新的征程，新的开始。大学阶段也应当继续努力才能对得起这高额的学费了。</p><h2 id="hexo→valaxy" tabindex="-1">Hexo→Valaxy <a class="header-anchor" href="#hexo→valaxy" aria-label="Permalink to &quot;Hexo→Valaxy&quot;">​</a></h2><p>其实本来在去年过年的时候就想着把博客框架换成valaxy框架，然后顺便给博客挂个CDN。但是碍于云游君还没出Hexo转移到Valaxy的迁移教程，以及学业的压力就打消了这个想法。</p><figure><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/biaoqing/fw.jpg" alt="废物" loading="lazy" decoding="async"></figure><p>这段时间闲下来了，便把框架更换成<a href="https://github.com/YunYouJun/valaxy" target="_blank" rel="noreferrer">Valaxy</a>。<s>主要发布一下这篇文章证明我还活着-0-</s></p><h2 id="暑假" tabindex="-1">暑假 <a class="header-anchor" href="#暑假" aria-label="Permalink to &quot;暑假&quot;">​</a></h2><p>从高考完到现在除了学车倒是一直闲在家里，本来是打算找个暑假工干的。但是碍于学车的话请假比较麻烦就没去找暑假工。</p><p>明天29号就要考科目三了，希望能一把过。</p><h2 id="end" tabindex="-1">End <a class="header-anchor" href="#end" aria-label="Permalink to &quot;End&quot;">​</a></h2><p>最后，谢谢你能看到这里。祝你生活愉快~ <s>也祝我</s></p><figure><img src="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/timepast.jpg" alt="时间流逝" loading="lazy" decoding="async"></figure><!--]--><!--]--><!----><!----></article><!-- </Transition> --><!--]--><!--[--><!--[--><!--[--><!----><ul class="post-copyright" m="y-4"><li class="post-copyright-author"><strong>本文作者：</strong><span>Masle</span></li><li class="post-copyright-link"><strong>本文链接：</strong><a href="https://masle.top/posts/essay/new-college-start" target="_blank" rel="noopener noreferrer" title="本文链接">https://masle.top/posts/essay/new-college-start</a></li><li class="post-copyright-license"><strong>版权声明：</strong><span>本博客所有文章除特别声明外，均默认采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" target="_blank" rel="noopener" title="CC BY-NC-SA 4.0 ">CC BY-NC-SA</a> 许可协议。</span></li></ul><!--]--><!--]--><!--]--></div><!--]--></div><!----></div><!--[--><!--]--><!--[--><nav class="post-nav" aria-label="文章导航"><div class="post-nav-item"><a href="/posts/essay/summary-2023" class="post-nav-link post-nav-prev" title="航行志记-2023"><span class="icon i-ri-arrow-left-s-line" aria-hidden="true"></span><span class="title">航行志记-2023</span></a></div><div class="post-nav-item"><a href="/posts/essay/forget" class="post-nav-link post-nav-next" title="遗忘"><span class="title">遗忘</span><span class="icon i-ri-arrow-right-s-line" aria-hidden="true"></span></a></div></nav><!--]--><!--[--><!--]--><!--[--><div class="yun-card flex-center overflow-hidden comment yun-comment sm:p-6 lg:px-12 xl:px-16" flex="col" min-h="100px" bg="$va-c-bg-light" w="full" p="4" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="w-full"><!----></div><!--]--></div><!----></div><!--]--><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--[--><!--]--><!--[--><!--]--></div><!--]--></main><!--[--><!----><!----><!----><!--]--><!--]--><!--[--><!----><!----><!--]--></div><footer flex="~ col" class="relative yun-footer va-footer px-4 py-4 pt-0 text-$va-c-text-light w-full mt-14" bg="white dark:$va-c-bg-soft" text="center sm"><div class="yun-cloud absolute top--10 left-0 right-0"><svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" fill="var(--yun-c-cloud)"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="48" y="0"></use><use xlink:href="#gentle-wave" x="48" y="3"></use><use xlink:href="#gentle-wave" x="48" y="5"></use><use xlink:href="#gentle-wave" x="48" y="7"></use></g></svg></div><!----><div class="copyright flex justify-center items-center gap-2" p="1"><span> © <!--[-->2021 - <!--]--> 2026</span><a class="animate-pulse inline-flex" href="https://www.yunyoujun.cn/sponsors/" target="_blank" title="Sponsor YunYouJun"><div class="i-ri-cloud-line"></div></a><span>Masle</span></div><div class="powered" m="2"><span>由 <a href="https://github.com/YunYouJun/valaxy.git" target="_blank" rel="noopener">Valaxy</a> <span class="op-60">v1.7.1</span> 驱动</span><span mx-1>|</span><span><span>主题</span><span mx-1>-</span><a href="https://github.com/YunYouJun/valaxy.git" title="valaxy-theme-yun" target="_blank">Yun</a><span class="ml-1 op-60">v1.7.1</span></span></div><!--[--><!-- 自定义页脚内容 --><div>本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</div><div>本站访客数 <span id="busuanzi_value_site_uv"></span> 人次</div><!--]--><div class="yun-footer-gradient"></div></footer></div><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerIntroPlaying":false,"bannerAnimationDone":false},"routerStore":{},"app":{"showLoading":true},"site":{}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://masle.top/#identity","@type":"Person","name":"Masle","url":"https://masle.top/","image":{"@id":"https://masle.top/posts/essay/new-college-start#/schema/image/1"},"sameAs":["https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&noverify=0","http://music.163.com/m/user/home?id=550725539","https://space.bilibili.com/389049232","https://www.travellings.cn/go.html"]},{"@id":"https://masle.top/#website","@type":"WebSite","description":"一起向着未来奔跑和冒险吧","inLanguage":"zh-CN","name":"Masle的小客栈","url":"https://masle.top/","publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/essay/new-college-start#webpage","@type":"WebPage","dateModified":"2023-07-28T11:25:07.000Z","datePublished":"2023-07-28T11:25:07.000Z","description":"距离上次更新博客已经过去一年多了，7月25号收到了大学录取通知书就想着是时候更新一下博客了。","name":"高考结束，再启航","url":"https://masle.top/posts/essay/new-college-start","breadcrumb":{"@id":"https://masle.top/posts/essay/new-college-start#breadcrumb"},"isPartOf":{"@id":"https://masle.top/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://masle.top/posts/essay/new-college-start"]}]},{"@id":"https://masle.top/posts/essay/new-college-start#article","dateModified":"2023-07-28T11:25:07.000Z","datePublished":"2023-07-28T11:25:07.000Z","description":"距离上次更新博客已经过去一年多了，7月25号收到了大学录取通知书就想着是时候更新一下博客了。","headline":"高考结束，再启航","inLanguage":"zh-CN","thumbnailUrl":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/dxtzs.jpg","url":"https://masle.top/posts/essay/new-college-start","@type":["Article","BlogPosting"],"author":{"@id":"https://masle.top/#identity"},"image":{"@id":"https://masle.top/posts/essay/new-college-start#/schema/image/2"},"isPartOf":{"@id":"https://masle.top/posts/essay/new-college-start#webpage"},"mainEntityOfPage":{"@id":"https://masle.top/posts/essay/new-college-start#webpage"},"publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/essay/new-college-start#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Masle的小客栈","item":"https://masle.top/","position":1},{"@type":"ListItem","name":"Posts","item":"https://masle.top/posts/","position":2},{"@type":"ListItem","name":"高考结束，再启航","item":"https://masle.top/posts/essay/new-college-start","position":3}]},{"@id":"https://masle.top/posts/essay/new-college-start#/schema/image/1","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg"},{"@id":"https://masle.top/posts/essay/new-college-start#/schema/image/2","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/dxtzs.jpg","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/new-college-start/dxtzs.jpg"}]}</script>
+  <div id="valaxy-teleports"></div>
+  
+</body>
+</html>

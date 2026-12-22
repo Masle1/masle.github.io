@@ -1,0 +1,1 @@
+import{t as e}from"./YunPostList.jjXpkNlV.js";import{K as t,t as n,y as r}from"./framework.B-sT-kZ7.js";import{t as i}from"./route-block.ChiJXsfH.js";var a={};typeof i==`function`&&i(a);var o=n(a,[[`render`,function(n,i){let a=e;return t(),r(a)}]]);export{o as default};

@@ -1,0 +1,1 @@
+import{D as e,K as t,Z as n,y as r}from"./framework.B-sT-kZ7.js";var i=e({__name:`YunGallery`,props:{photos:{}},setup(e){return(i,a)=>{let o=n(`VAGallery`);return t(),r(o,{photos:e.photos},null,8,[`photos`])}}});export{i as default};

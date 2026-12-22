@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{margin:0;opacity:0!important}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  var observer = new MutationObserver(check);
+  var timer = maxDuration ? setTimeout(reveal, maxDuration) : void 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    observer.disconnect();
+    clearTimeout(timer);
+    document.removeEventListener("load", check, true);
+    removeEventListener("load", reveal);
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    if (!document.body) return;
+    var links = document.head.querySelectorAll('link[rel~="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      if (!link.disabled && !link.sheet) return;
+    }
+    reveal();
+  }
+  observer.observe(document.documentElement, { childList: true });
+  observer.observe(document.head, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["media", "rel", "disabled"]
+  });
+  document.addEventListener("load", check, true);
+  addEventListener("load", reveal);
+})(5000)</script>
+    <script>
+    (function() {
+      var fallback = "zh-CN";
+      var supported = ["zh-CN", "en"];
+      var stored = '';
+      try { stored = localStorage.getItem('valaxy-locale') || ''; } catch (e) {}
+      var normalized = stored.trim().toLowerCase();
+      var matched = supported.find(function(lang) { return lang.toLowerCase() === normalized; });
+      document.documentElement.setAttribute('lang', matched || fallback);
+    })();
+    </script>
+    
+  <script type="module" crossorigin src="/assets/index.BFHc4cUz.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.B-sT-kZ7.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.BIq5bKGu.js">
+  <link rel="modulepreload" crossorigin href="/assets/dist.DgAyhB0d.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.BtbtbAvF.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.B60lQs3H.js">
+  <link rel="modulepreload" crossorigin href="/assets/vue.BT5UveGE.B7gfdAqw.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.CLqvhOZf.js">
+  <link rel="modulepreload" crossorigin href="/assets/client.K2mB9bS_.js">
+  <link rel="modulepreload" crossorigin href="/assets/module.Dghhedrs.js">
+  <link rel="modulepreload" crossorigin href="/assets/composables.DYkIY05D.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+  <link rel="modulepreload" crossorigin href="/assets/utils.Dfli6ys4.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+  <link rel="modulepreload" crossorigin href="/assets/sanitize.DgVZ_sV9.js">
+  <link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+  <link rel="modulepreload" crossorigin href="/assets/Primitive.3GDtowCH.js">
+  <link rel="modulepreload" crossorigin href="/assets/Teleport.BRa1Fu5a.js">
+  <link rel="modulepreload" crossorigin href="/assets/useForwardProps.BlITAEU3.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.B1y9exGg.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.CoM5tMve.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.2BhPXv4X.css">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+<link rel="modulepreload" crossorigin href="/assets/post.DOhYolYU.js">
+<link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+<link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCollectionMobile.CCuSPRwe.js">
+<link rel="modulepreload" crossorigin href="/assets/forget.a_-fy5qu.js">
+<link rel="modulepreload" crossorigin href="/assets/ValaxyMain.DOunL6zO.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPageHeader.j0ZbMxrG.js">
+<link rel="modulepreload" crossorigin href="/assets/localMenu.DGHUFyLd.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPostMeta.ChaCErH4.js">
+<link rel="modulepreload" crossorigin href="/assets/YunComment.Bnn1GBbM.js">
+<link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+<link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遗忘 - Masle的小客栈</title>
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="现在的我们每天都会接收来自这个世界的海量信息，无论是现实生活还是网络世界。都需要我们在有限的时间内去筛选、去处理这些信息。 而我不是善于处理这些信息的人，只能尽我所能去的记住那些临近现实、和相对重要的信息。今天我刷视频的时候，偶然看到这样的一段言论，便把它放进这篇文章里面。…">
+<meta property="og:description" content="现在的我们每天都会接收来自这个世界的海量信息，无论是现实生活还是网络世界。都需要我们在有限的时间内去筛选、去处理这些信息。 而我不是善于处理这些信息的人，只能尽我所能去的记住那些临近现实、和相对重要的信息。今天我刷视频的时候，偶然看到这样的一段言论，便把它放进这篇文章里面。…">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="Masle的小客栈">
+<meta property="og:title" content="遗忘">
+<meta property="og:image" content="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/forget/forgettingcurve.png">
+<meta property="og:image:alt" content="遗忘">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://masle.top/posts/essay/forget">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="现在的我们每天都会接收来自这个世界的海量信息，无论是现实生活还是网络世界。都需要我们在有限的时间内去筛选、去处理这些信息。 而我不是善于处理这些信息的人，只能尽我所能去的记住那些临近现实、和相对重要的信息。今天我刷视频的时候，偶然看到这样的一段言论，便把它放进这篇文章里面。…">
+<meta name="twitter:image" content="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/forget/forgettingcurve.png">
+<meta name="twitter:title" content="遗忘">
+<link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png" type="image/png">
+<meta name="generator" content="Valaxy 1.7.1">
+<link rel="alternate" type="application/rss+xml" title="Masle的小客栈" href="https://masle.top/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Masle的小客栈" href="https://masle.top/atom.xml">
+<link rel="canonical" href="https://masle.top/posts/essay/forget">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu is-nimbo-nav z-$yun-z-nav-menu fixed bg-transparent" data-v-b3c365ba><!--  --><div class="inline-flex justify-start items-center flex-1 gap-1" data-v-b3c365ba><button type="button" class="vt-hamburger menu-btn sidebar-toggle yun-action-btn leading-4 lg:hidden!" aria-label="mobile navigation" aria-expanded="false" z="$yun-z-menu-btn" data-v-b3c365ba><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="首页" title="首页" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-home-4-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><div class="hidden lg:contents" data-v-b3c365ba><!--[--><a href="/posts/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="menu.posts" title="menu.posts" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-article-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/links/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="我的小伙伴们" title="我的小伙伴们" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-open-arm-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/sub/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="博客订阅及留言板" title="博客订阅及留言板" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-notification-2-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-b3c365ba><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-b3c365ba><!----><span class="font-light truncate">Masle的小客栈</span></div></div><div class="inline-flex justify-end items-center flex-1 gap-1" data-v-b3c365ba><!-- <template v-if="!app.isMobile && themeConfig.nav">
+        <template v-for="item in themeConfig.nav" :key="item.text">
+          <AppLink
+            v-if="'link' in item"
+            :to="item.link"
+            class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+            inline-flex cursor="pointer"
+            hover="bg-white/80 dark:bg-black/80"
+            z="$yun-z-menu-btn"
+          >
+            {{ item.text }}
+          </AppLink>
+          <template v-else-if="'items' in item" />
+        </template>
+      </template> --><button type="button" class="yun-action-btn hidden sm:inline-flex" title="切换语言" aria-label="切换语言" data-v-b3c365ba><div i-ri-translate class="transition transform" aria-hidden="true"></div></button><button type="button" class="yun-action-btn yun-toggle-dark" title="切换深色模式" aria-label="切换深色模式" data-v-b3c365ba><div i="ri-sun-line dark:ri-moon-line" aria-hidden="true"></div></button><!--[--><button type="button" class="yun-search-btn yun-action-btn popup-trigger" title="搜索" aria-label="搜索" aria-expanded="false"><svg class="yun-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="yun-search-icon-lens" cx="10.5" cy="10.5" r="7.5" transform="rotate(45 10.5 10.5)"></circle><line class="yun-search-icon-handle" x1="19" y1="19" x2="5" y2="5"></line><line class="yun-search-icon-cross" x1="19" y1="5" x2="5" y2="19"></line></svg></button><!----><!--]--></div></div><!--[--><!----><!----><!--]--><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><button type="button" class="back-to-top yun-icon-btn" aria-label="回到顶部" title="回到顶部" tabindex="-1" aria-hidden="true" style=""><div class="back-to-top-arrow" i-ri-arrow-up-s-line aria-hidden="true"></div></button><!--]--><!--[--><!--]--><!----><!--]--><div class="min-h-screen flex flex-col"><!----><div class="mt-12 md:mt-24 yun-layout-wrapper-content yun-layout-wrapper__content"><!--[--><div class="yun-layout-left gap-4 sticky top-$yun-margin-top w-80"><!--[--><!--[--><div class="yun-card flex-center overflow-hidden p-4 min-h-sm" flex="~ col gap-1" min-h="100px" bg="$va-c-bg-light" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="site-info gap-1 items-center text-center" flex="~ col" p="t-8"><a href="/about" class="site-author-avatar inline-flex-center"><div class="relative yun-author-avatar"><div class="absolute size-full avatar-bg bg-image-$yun-home-hero-image-background-image filter-blur-2xl op-30"></div><img class="rounded-full size-full bg-white dark:bg-white/20 p-1 m-0 absolute" src="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg" alt="avatar" width="100" height="100" fetchpriority="high"><span class="has-message site-author-status absolute"><span class="site-author-status-emoji">🌞</span><span class="site-author-status-msg-wrap"><span class="site-author-status-msg">Every cloud has a silver lining.</span></span></span></div></a><a href="/about" class="site-author-name font-black font-serif text-$va-c-text op-80 hover:op-100 flex-center">Masle</a><a href="/about/site" class="site-name text-lg leading-loose">Masle的小客栈</a><p class="site-subtitle block op-70" text="xs">Every cloud has a silver lining.</p><div class="site-description">一起向着未来奔跑和冒险吧</div></div><div class="yun-gradient-line my-3"></div><nav class="site-nav has-hover-pill" text-xl><span class="site-nav-hover-pill" style="width:0px;height:0px;transform:translate3d(0px, 0px, 0);" aria-hidden="true"></span><a href="/archives/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="归档" aria-label="归档"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-archive-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-archive-fill" aria-hidden="true"></div><span class="text-xs">归档</span></div><span class="count text-base">15</span></a><a href="/categories/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="分类" aria-label="分类"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-folder-2-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-folder-2-fill" aria-hidden="true"></div><span class="text-xs">分类</span></div><span class="count text-base">4</span></a><a href="/tags/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="标签" aria-label="标签"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-price-tag-3-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-price-tag-3-fill" aria-hidden="true"></div><span class="text-xs">标签</span></div><span class="count text-base">18</span></a></nav><!--[--><div class="yun-gradient-line my-3"></div><div class="links-of-author"><!--[--><a class="links-of-author-item yun-icon-btn" rel="noopener" href="/atom.xml" title="Atom" aria-label="Atom" target="_blank" style="color:orange;"><div class="i-ri-rss-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&amp;noverify=0" title="QQ 1848177368" aria-label="QQ 1848177368" target="_blank" style="color:#12B7F5;"><div class="i-ri-qq-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="http://music.163.com/m/user/home?id=550725539" title="网易云音乐" aria-label="网易云音乐" target="_blank" style="color:#C20C0C;"><div class="i-ri-netease-cloud-music-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://space.bilibili.com/389049232" title="哔哩哔哩" aria-label="哔哩哔哩" target="_blank" style="color:#FF8EB3;"><div class="i-ri-bilibili-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="mailto:Masle04@outlook.com" title="E-Mail" aria-label="E-Mail" target="_blank" style="color:#8E71C1;"><div class="i-ri-mail-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://www.travellings.cn/go.html" title="Travelling" aria-label="Travelling" target="_blank" style="color:var(--va-c-text);"><div class="i-ri-train-line icon" aria-hidden="true"></div></a><!--]--></div><!--]--><!--[--><div class="yun-gradient-line my-3"></div><div class="yun-sidebar-links links flex-center flex-wrap gap-1" data-v-340ed87f><!--[--><a href="/links/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="我的小伙伴们" aria-label="我的小伙伴们" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-open-arm-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><a href="/sub/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="博客订阅及留言板" aria-label="博客订阅及留言板" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-notification-2-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><!--]--></div><!--]--><!--]--></div><!----></div><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--]--><!--]--></div><!----><main class="yun-main lt-md:w-full" flex="~ center"><!--[--><div class="content w-full md:w-3xl lg:w-2xl xl:w-2xl 2xl:w-4xl" flex="~ col grow" p="lt-md:0"><div class="yun-card flex-center overflow-hidden yun-main-card" flex="col" min-h="100px" bg="$va-c-bg-light" m="0" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="yun-reading-actions"><div data-yun-author-note-actions></div><!----></div><div class="mt-8 mb-4"><!--[--><header class="post-header" data-v-c4f6c6d4><h1 class="post-title flex-center" p="2" text="center" font="serif bold" style="color:" data-v-c4f6c6d4><!--v-if--><span inline-flex class="leading-none" data-yun-vt-page-title="/posts/essay/forget" data-v-c4f6c6d4>遗忘</span></h1></header><!--]--></div><!--[--><!--[--><!--[--><!--[--><!----><div flex="~ center" text="sm" class="post-meta-col post-meta gap-4"><div class="post-time flex items-center gap-4"><span class="posted-time inline-flex-center gap-1" title="发表于2022-05-04 16:14:33"><div class="inline-block" i-ri-calendar-line></div><time class="op-80">2022-05-04</time></span><!----></div><!--[--><span id="busuanzi_container_page_pv"> 本文总阅读量 <span id="busuanzi_value_page_pv"></span> 次 </span><!--]--><div class="inline-flex-center gap-4"><div class="inline-flex-center post-counter gap-4"><span class="word-count inline-flex-center gap-1" title="本文字数"><div class="inline-block" i-ri-file-word-line></div><span class="op-80">2k</span></span><span class="reading-time inline-flex-center gap-1" title="阅读时长"><div i-ri-timer-line></div><time class="op-80">8m</time></span></div><div class="inline-flex gap-4" text="sm" h="5"><!----><!----></div><!----><!----></div></div><!--]--><!----><div class="inline-flex mt-2" text="sm" py="1"><a href="/categories?category=%E7%AB%99%E9%95%BF%E7%9A%84%E5%B0%8F%E7%AC%94%E8%AE%B0" class="yun-post-badge post-category inline-flex-center text-xs" px-2 h="7" border rounded-full><div m="x-1" inline-flex i-ri-folder-2-line></div><span>站长的小笔记</span></a><span mx="2"></span><div class="post-tags inline-flex" items="center" gap="1" flex="wrap 1" justify="end"><!--[--><a href="/tags/?tag=%E6%97%B6%E5%85%89" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>时光</span></a><a href="/tags/?tag=%E5%8F%8D%E6%80%9D" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>反思</span></a><a href="/tags/?tag=%E8%AE%B0%E5%BD%95" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>记录</span></a><!--]--></div></div><!--]--><!--]--><!--]--><div p="x-4 b-8" class="sm:px-6 md:px-10 lg:px-12 2xl:px-16" w="full"><!--[--><!--]--><!--[--><!-- <Transition appear> --><article class="markdown-body"><!--[--><!----><!----><!--[--><!--]--><!--[--><p>现在的我们每天都会接收来自这个世界的海量信息，无论是现实生活还是网络世界。都需要我们在有限的时间内去筛选、去处理这些信息。</p><p>而我不是善于处理这些信息的人，只能尽我所能去的记住那些临近现实、和相对重要的信息。今天我刷视频的时候，偶然看到这样的一段言论，便把它放进这篇文章里面。</p><blockquote><p>现在信息时代，年轻人的机会好像是很多。可是像我这样的普通人，又哪来的能力去发现、鉴别并把握呢？只能像个孩子一样，拼劲全力去接从天上掉下来的糖果。不知道哪一颗是真的，哪一个颗是假的。不过是称热血未凉之时，尽可能地多抓住一些，可能将来的哪一天我会发现自己拼尽全力攥住了这一把全是石子。 –<a href="https://www.bilibili.com/video/BV1dY411w7G3" target="_blank" rel="noreferrer">Zhan I</a></p></blockquote><!-- more --><hr><div class="info"><blockquote><p>遗忘是记忆中的一个特殊功能。人类的感觉器官接收到的信息非常多。而遗忘使得人只保留重要的、相关的信息，减轻大脑空间压力，有积极意义。一个事件会否被遗忘，跟与其联系之事件的数目、它所唤起情感和时间，还有和身体状态有关。但普遍认为，相对于记忆是主动，遗忘是被动的。就是说，人能够主动选择记住某件事，而不能选择去忘记某件事。为了避免将重要的信息被遗忘，人们通常的做法是：复习。在保罗康纳顿的研究中，他认为有七种不同的遗忘形式，分别是：强制消除性遗忘，指向性遗忘，制造新身份性遗忘，结构失忆性遗忘，废止性遗忘，计划忘却性遗忘和受辱性遗忘。 –<a href="https://zh.wikipedia.org/wiki/%E9%81%97%E5%BF%98" target="_blank" rel="noreferrer">维基百科</a></p></blockquote></div><!----><h2 id="现实" tabindex="-1">现实 <a class="header-anchor" href="#现实" aria-label="Permalink to &quot;现实&quot;">​</a></h2><p>我发现我每天有一句频率很高的话，就是“我忘记了”“我不知道”。虽然有一部分是无关紧要的事情，但是还有一部分是相对重要的。也有可能是每天都过着相似而又独特的生活，使得大脑遗忘了我每一天的所作所为，只剩下那些刚学会却又岌岌可危的知识，也不知几天后它们又会被新的知识所挤掉，所遗忘。</p><p>初三的时候，有一位估计五六十岁的英语老师曾对我们提到过一个记忆曲线，说要永远记住一个东西，需要连续21天对一个东西进行记忆。但是我找了在网上搜索了一下啊，并没有找到这个记忆曲线。不过倒是找到了一个“十五天八个周期”的周期记忆法，也许可能是我记错了当时英语老师所提到的天数吧。又或者我被网上那些“21天学会***”所洗脑了吧。网上说通过这个周期性记忆法基本就可以达成永久性记忆了，但是要经过15天八个周期，这时间跨度之长，恐怕很少有人能坚持到最后吧。<s>至少我是坚持不下去的，毕竟每天要学习的东西真的太多了。</s></p><ul><li>第一个记忆周期:5分钟</li><li>第二个记忆周期:30分钟</li><li>第三个记忆周期:12小时</li><li>第四个记忆周期:1天</li><li>第五个记忆周期:2天</li><li>第六个记忆周期:4天</li><li>第七个记忆周期:7天</li><li>第八个记忆周期:15天</li></ul><p>我还查询到这个周期记忆法，是人们通过艾宾浩斯遗忘曲线总结出来的。</p><blockquote><p>遗忘曲线（Forgetting curve）是用于表述记忆中的中长期记忆的遗忘率的一种曲线。这一曲线最早由心理学家赫尔曼·艾宾浩斯通过自己1880年到1885年的实验提出。在这一实验中，艾宾浩斯使用了一些毫无意义的字母组合。通过记忆这些字母组合，并在一系列时间间隔后检查遗忘率，得到了这一曲线。因此，这一曲线又叫艾宾浩斯遗忘曲线。 –<a href="https://zh.wikipedia.org/wiki/%E9%81%97%E5%BF%98%E6%9B%B2%E7%BA%BF" target="_blank" rel="noreferrer">维基百科</a></p></blockquote><figure><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/forget/forgettingcurve.png" alt="遗忘曲线" loading="lazy" decoding="async"></figure><p>上面的这些数据是专家调查研究出来的结果，我认为那些“知识”相比于“富有情感，真正感触到你的事情”会更容易遗忘。 就好比你一年前学习的知识现在可能忘得差不多了，但是在你小时候会有一些记忆是到现在都一直记得的。当然这也是因为这种记忆比较贴合实际，且富有情感。使得我们时不时的会回想起来，所以归根到底还是跟周期记忆有关系。而知识，我们学习了一些知识后，还会不断学习了新的知识。那些旧的知识的使用率就会大幅降低，从而导致旧知识的遗忘。这也是老师时常要求我们要复习的原因。同时也是我认为那些“知识”相比于“富有情感，真正感触到你的事情”会更容易遗忘的原因。</p><p>我在公交车上时常会想各种各样的事情，会想象这个事情会怎样发展以及各种剧情。但是在下车的那一瞬间，好像一切都已在我脑海中消失。我也是个不会说话的人，甚至我在想和别人说一件事情的时候，我会在脑海中把这件事“排练”一遍。提前把要说的话想好了，但是到真正说话的时候却还是无法表达自己的真正想法。不知道当时是否是因为紧张而遗忘了当初的想法，还是因为没有勇气把想法脱口而出。<s>好像写偏了emmm</s></p><h2 id="舍离" tabindex="-1">舍离 <a class="header-anchor" href="#舍离" aria-label="Permalink to &quot;舍离&quot;">​</a></h2><p>这篇文章最初是在期中考成绩出来后，对于不理想的成绩，或者是对于之前的我能够解答的题目而冒出了这个想法。<s>与其说是因为粗心也考了这个成绩，还不如说是平常甚至考前没有复习知识点。<s>但是过了几天后我又打消了这个念头</s>(毕竟水一篇文章还是挺废时间的)</s>，认为好像没有必要去写这个东西。也有一部分原因是云游君最近在搭建一个新的静态博客框架<a href="https://github.com/YunYouJun/valaxy" target="_blank" rel="noreferrer">Valaxy</a>，我想等到时候Valaxy可以用了之后再来看看新文章要写什么。</p><hr><!----><p>最近一段时间，也发生了令人难过的事情。在五月一日下午。也就是三天前，我的外婆离世了。</p><p>我总觉得应该记录点什么东西，却又觉得专门在博客上发一篇这个不太合适。所以我还是选择在这篇的文章末，来纪念一下。</p><p>这是我第一次这么深刻的感受到亲人的离世。</p><p>我仍还记得许多一起相处的时光，这是我这辈子无法遗忘、无法抹去的记忆。</p><p>回想起来一切是那么的突然，但却是现在必须面对的事实。</p><blockquote><p>死亡不代表逝者的离去，它只是以另一种方式存在。</p></blockquote><p>您没有离去，只是换了个地方活在人心里。</p><p>希望您在新的地方一切都好。</p><!--]--><!--]--><!----><!----></article><!-- </Transition> --><!--]--><!--[--><!--[--><!--[--><!----><ul class="post-copyright" m="y-4"><li class="post-copyright-author"><strong>本文作者：</strong><span>Masle</span></li><li class="post-copyright-link"><strong>本文链接：</strong><a href="https://masle.top/posts/essay/forget" target="_blank" rel="noopener noreferrer" title="本文链接">https://masle.top/posts/essay/forget</a></li><li class="post-copyright-license"><strong>版权声明：</strong><span>本博客所有文章除特别声明外，均默认采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" target="_blank" rel="noopener" title="CC BY-NC-SA 4.0 ">CC BY-NC-SA</a> 许可协议。</span></li></ul><!--]--><!--]--><!--]--></div><!--]--></div><!----></div><!--[--><!--]--><!--[--><nav class="post-nav" aria-label="文章导航"><div class="post-nav-item"><a href="/posts/essay/new-college-start" class="post-nav-link post-nav-prev" title="高考结束，再启航"><span class="icon i-ri-arrow-left-s-line" aria-hidden="true"></span><span class="title">高考结束，再启航</span></a></div><div class="post-nav-item"><a href="/posts/note/html-basic" class="post-nav-link post-nav-next" title="HTML基础笔记"><span class="title">HTML基础笔记</span><span class="icon i-ri-arrow-right-s-line" aria-hidden="true"></span></a></div></nav><!--]--><!--[--><!--]--><!--[--><div class="yun-card flex-center overflow-hidden comment yun-comment sm:p-6 lg:px-12 xl:px-16" flex="col" min-h="100px" bg="$va-c-bg-light" w="full" p="4" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="w-full"><!----></div><!--]--></div><!----></div><!--]--><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--[--><!--]--><!--[--><!--]--></div><!--]--></main><!--[--><!----><!----><!----><!--]--><!--]--><!--[--><!----><!----><!--]--></div><footer flex="~ col" class="relative yun-footer va-footer px-4 py-4 pt-0 text-$va-c-text-light w-full mt-14" bg="white dark:$va-c-bg-soft" text="center sm"><div class="yun-cloud absolute top--10 left-0 right-0"><svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" fill="var(--yun-c-cloud)"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="48" y="0"></use><use xlink:href="#gentle-wave" x="48" y="3"></use><use xlink:href="#gentle-wave" x="48" y="5"></use><use xlink:href="#gentle-wave" x="48" y="7"></use></g></svg></div><!----><div class="copyright flex justify-center items-center gap-2" p="1"><span> © <!--[-->2021 - <!--]--> 2026</span><a class="animate-pulse inline-flex" href="https://www.yunyoujun.cn/sponsors/" target="_blank" title="Sponsor YunYouJun"><div class="i-ri-cloud-line"></div></a><span>Masle</span></div><div class="powered" m="2"><span>由 <a href="https://github.com/YunYouJun/valaxy.git" target="_blank" rel="noopener">Valaxy</a> <span class="op-60">v1.7.1</span> 驱动</span><span mx-1>|</span><span><span>主题</span><span mx-1>-</span><a href="https://github.com/YunYouJun/valaxy.git" title="valaxy-theme-yun" target="_blank">Yun</a><span class="ml-1 op-60">v1.7.1</span></span></div><!--[--><!-- 自定义页脚内容 --><div>本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</div><div>本站访客数 <span id="busuanzi_value_site_uv"></span> 人次</div><!--]--><div class="yun-footer-gradient"></div></footer></div><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerIntroPlaying":false,"bannerAnimationDone":false},"routerStore":{},"app":{"showLoading":true},"site":{}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://masle.top/#identity","@type":"Person","name":"Masle","url":"https://masle.top/","image":{"@id":"https://masle.top/posts/essay/forget#/schema/image/1"},"sameAs":["https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&noverify=0","http://music.163.com/m/user/home?id=550725539","https://space.bilibili.com/389049232","https://www.travellings.cn/go.html"]},{"@id":"https://masle.top/#website","@type":"WebSite","description":"一起向着未来奔跑和冒险吧","inLanguage":"zh-CN","name":"Masle的小客栈","url":"https://masle.top/","publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/essay/forget#webpage","@type":"WebPage","dateModified":"2022-05-04T16:14:33.000Z","datePublished":"2022-05-04T16:14:33.000Z","description":"现在的我们每天都会接收来自这个世界的海量信息，无论是现实生活还是网络世界。都需要我们在有限的时间内去筛选、去处理这些信息。 而我不是善于处理这些信息的人，只能尽我所能去的记住那些临近现实、和相对重要的信息。今天我刷视频的时候，偶然看到这样的一段言论，便把它放进这篇文章里面。…","name":"遗忘","url":"https://masle.top/posts/essay/forget","breadcrumb":{"@id":"https://masle.top/posts/essay/forget#breadcrumb"},"isPartOf":{"@id":"https://masle.top/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://masle.top/posts/essay/forget"]}]},{"@id":"https://masle.top/posts/essay/forget#article","dateModified":"2022-05-04T16:14:33.000Z","datePublished":"2022-05-04T16:14:33.000Z","description":"现在的我们每天都会接收来自这个世界的海量信息，无论是现实生活还是网络世界。都需要我们在有限的时间内去筛选、去处理这些信息。 而我不是善于处理这些信息的人，只能尽我所能去的记住那些临近现实、和相对重要的信息。今天我刷视频的时候，偶然看到这样的一段言论，便把它放进这篇文章里面。…","headline":"遗忘","inLanguage":"zh-CN","thumbnailUrl":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/forget/forgettingcurve.png","url":"https://masle.top/posts/essay/forget","@type":["Article","BlogPosting"],"author":{"@id":"https://masle.top/#identity"},"image":{"@id":"https://masle.top/posts/essay/forget#/schema/image/2"},"isPartOf":{"@id":"https://masle.top/posts/essay/forget#webpage"},"mainEntityOfPage":{"@id":"https://masle.top/posts/essay/forget#webpage"},"publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/essay/forget#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Masle的小客栈","item":"https://masle.top/","position":1},{"@type":"ListItem","name":"Posts","item":"https://masle.top/posts/","position":2},{"@type":"ListItem","name":"遗忘","item":"https://masle.top/posts/essay/forget","position":3}]},{"@id":"https://masle.top/posts/essay/forget#/schema/image/1","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg"},{"@id":"https://masle.top/posts/essay/forget#/schema/image/2","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/forget/forgettingcurve.png","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/forget/forgettingcurve.png"}]}</script>
+  <div id="valaxy-teleports"></div>
+  
+</body>
+</html>

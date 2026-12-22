@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{margin:0;opacity:0!important}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  var observer = new MutationObserver(check);
+  var timer = maxDuration ? setTimeout(reveal, maxDuration) : void 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    observer.disconnect();
+    clearTimeout(timer);
+    document.removeEventListener("load", check, true);
+    removeEventListener("load", reveal);
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    if (!document.body) return;
+    var links = document.head.querySelectorAll('link[rel~="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      if (!link.disabled && !link.sheet) return;
+    }
+    reveal();
+  }
+  observer.observe(document.documentElement, { childList: true });
+  observer.observe(document.head, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["media", "rel", "disabled"]
+  });
+  document.addEventListener("load", check, true);
+  addEventListener("load", reveal);
+})(5000)</script>
+    <script>
+    (function() {
+      var fallback = "zh-CN";
+      var supported = ["zh-CN", "en"];
+      var stored = '';
+      try { stored = localStorage.getItem('valaxy-locale') || ''; } catch (e) {}
+      var normalized = stored.trim().toLowerCase();
+      var matched = supported.find(function(lang) { return lang.toLowerCase() === normalized; });
+      document.documentElement.setAttribute('lang', matched || fallback);
+    })();
+    </script>
+    
+  <script type="module" crossorigin src="/assets/index.BFHc4cUz.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.B-sT-kZ7.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.BIq5bKGu.js">
+  <link rel="modulepreload" crossorigin href="/assets/dist.DgAyhB0d.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.BtbtbAvF.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.B60lQs3H.js">
+  <link rel="modulepreload" crossorigin href="/assets/vue.BT5UveGE.B7gfdAqw.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.CLqvhOZf.js">
+  <link rel="modulepreload" crossorigin href="/assets/client.K2mB9bS_.js">
+  <link rel="modulepreload" crossorigin href="/assets/module.Dghhedrs.js">
+  <link rel="modulepreload" crossorigin href="/assets/composables.DYkIY05D.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+  <link rel="modulepreload" crossorigin href="/assets/utils.Dfli6ys4.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+  <link rel="modulepreload" crossorigin href="/assets/sanitize.DgVZ_sV9.js">
+  <link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+  <link rel="modulepreload" crossorigin href="/assets/Primitive.3GDtowCH.js">
+  <link rel="modulepreload" crossorigin href="/assets/Teleport.BRa1Fu5a.js">
+  <link rel="modulepreload" crossorigin href="/assets/useForwardProps.BlITAEU3.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.B1y9exGg.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.CoM5tMve.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.2BhPXv4X.css">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+<link rel="modulepreload" crossorigin href="/assets/post.DOhYolYU.js">
+<link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+<link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCollectionMobile.CCuSPRwe.js">
+<link rel="modulepreload" crossorigin href="/assets/set-up-forum.BlNpwpjV.js">
+<link rel="modulepreload" crossorigin href="/assets/ValaxyMain.DOunL6zO.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPageHeader.j0ZbMxrG.js">
+<link rel="modulepreload" crossorigin href="/assets/localMenu.DGHUFyLd.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPostMeta.ChaCErH4.js">
+<link rel="modulepreload" crossorigin href="/assets/YunComment.Bnn1GBbM.js">
+<link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+<link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个论坛的诞生 - Masle的小客栈</title>
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="其实我一开始并不是想搭建一个论坛，只是想实现一些我在本站不方便实现的功能。 不过好像那样有点大材小用了，但是我发现了他可以作为一个论坛。">
+<meta property="og:description" content="其实我一开始并不是想搭建一个论坛，只是想实现一些我在本站不方便实现的功能。 不过好像那样有点大材小用了，但是我发现了他可以作为一个论坛。">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="Masle的小客栈">
+<meta property="og:title" content="一个论坛的诞生">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://masle.top/posts/essay/set-up-forum">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:description" content="其实我一开始并不是想搭建一个论坛，只是想实现一些我在本站不方便实现的功能。 不过好像那样有点大材小用了，但是我发现了他可以作为一个论坛。">
+<meta name="twitter:title" content="一个论坛的诞生">
+<link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png" type="image/png">
+<meta name="generator" content="Valaxy 1.7.1">
+<link rel="alternate" type="application/rss+xml" title="Masle的小客栈" href="https://masle.top/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Masle的小客栈" href="https://masle.top/atom.xml">
+<link rel="canonical" href="https://masle.top/posts/essay/set-up-forum">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu is-nimbo-nav z-$yun-z-nav-menu fixed bg-transparent" data-v-b3c365ba><!--  --><div class="inline-flex justify-start items-center flex-1 gap-1" data-v-b3c365ba><button type="button" class="vt-hamburger menu-btn sidebar-toggle yun-action-btn leading-4 lg:hidden!" aria-label="mobile navigation" aria-expanded="false" z="$yun-z-menu-btn" data-v-b3c365ba><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="首页" title="首页" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-home-4-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><div class="hidden lg:contents" data-v-b3c365ba><!--[--><a href="/posts/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="menu.posts" title="menu.posts" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-article-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/links/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="我的小伙伴们" title="我的小伙伴们" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-open-arm-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/sub/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="博客订阅及留言板" title="博客订阅及留言板" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-notification-2-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-b3c365ba><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-b3c365ba><!----><span class="font-light truncate">Masle的小客栈</span></div></div><div class="inline-flex justify-end items-center flex-1 gap-1" data-v-b3c365ba><!-- <template v-if="!app.isMobile && themeConfig.nav">
+        <template v-for="item in themeConfig.nav" :key="item.text">
+          <AppLink
+            v-if="'link' in item"
+            :to="item.link"
+            class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+            inline-flex cursor="pointer"
+            hover="bg-white/80 dark:bg-black/80"
+            z="$yun-z-menu-btn"
+          >
+            {{ item.text }}
+          </AppLink>
+          <template v-else-if="'items' in item" />
+        </template>
+      </template> --><button type="button" class="yun-action-btn hidden sm:inline-flex" title="切换语言" aria-label="切换语言" data-v-b3c365ba><div i-ri-translate class="transition transform" aria-hidden="true"></div></button><button type="button" class="yun-action-btn yun-toggle-dark" title="切换深色模式" aria-label="切换深色模式" data-v-b3c365ba><div i="ri-sun-line dark:ri-moon-line" aria-hidden="true"></div></button><!--[--><button type="button" class="yun-search-btn yun-action-btn popup-trigger" title="搜索" aria-label="搜索" aria-expanded="false"><svg class="yun-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="yun-search-icon-lens" cx="10.5" cy="10.5" r="7.5" transform="rotate(45 10.5 10.5)"></circle><line class="yun-search-icon-handle" x1="19" y1="19" x2="5" y2="5"></line><line class="yun-search-icon-cross" x1="19" y1="5" x2="5" y2="19"></line></svg></button><!----><!--]--></div></div><!--[--><!----><!----><!--]--><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><button type="button" class="back-to-top yun-icon-btn" aria-label="回到顶部" title="回到顶部" tabindex="-1" aria-hidden="true" style=""><div class="back-to-top-arrow" i-ri-arrow-up-s-line aria-hidden="true"></div></button><!--]--><!--[--><!--]--><!----><!--]--><div class="min-h-screen flex flex-col"><!----><div class="mt-12 md:mt-24 yun-layout-wrapper-content yun-layout-wrapper__content"><!--[--><div class="yun-layout-left gap-4 sticky top-$yun-margin-top w-80"><!--[--><!--[--><div class="yun-card flex-center overflow-hidden p-4 min-h-sm" flex="~ col gap-1" min-h="100px" bg="$va-c-bg-light" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="site-info gap-1 items-center text-center" flex="~ col" p="t-8"><a href="/about" class="site-author-avatar inline-flex-center"><div class="relative yun-author-avatar"><div class="absolute size-full avatar-bg bg-image-$yun-home-hero-image-background-image filter-blur-2xl op-30"></div><img class="rounded-full size-full bg-white dark:bg-white/20 p-1 m-0 absolute" src="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg" alt="avatar" width="100" height="100" fetchpriority="high"><span class="has-message site-author-status absolute"><span class="site-author-status-emoji">🌞</span><span class="site-author-status-msg-wrap"><span class="site-author-status-msg">Every cloud has a silver lining.</span></span></span></div></a><a href="/about" class="site-author-name font-black font-serif text-$va-c-text op-80 hover:op-100 flex-center">Masle</a><a href="/about/site" class="site-name text-lg leading-loose">Masle的小客栈</a><p class="site-subtitle block op-70" text="xs">Every cloud has a silver lining.</p><div class="site-description">一起向着未来奔跑和冒险吧</div></div><div class="yun-gradient-line my-3"></div><nav class="site-nav has-hover-pill" text-xl><span class="site-nav-hover-pill" style="width:0px;height:0px;transform:translate3d(0px, 0px, 0);" aria-hidden="true"></span><a href="/archives/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="归档" aria-label="归档"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-archive-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-archive-fill" aria-hidden="true"></div><span class="text-xs">归档</span></div><span class="count text-base">15</span></a><a href="/categories/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="分类" aria-label="分类"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-folder-2-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-folder-2-fill" aria-hidden="true"></div><span class="text-xs">分类</span></div><span class="count text-base">4</span></a><a href="/tags/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="标签" aria-label="标签"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-price-tag-3-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-price-tag-3-fill" aria-hidden="true"></div><span class="text-xs">标签</span></div><span class="count text-base">18</span></a></nav><!--[--><div class="yun-gradient-line my-3"></div><div class="links-of-author"><!--[--><a class="links-of-author-item yun-icon-btn" rel="noopener" href="/atom.xml" title="Atom" aria-label="Atom" target="_blank" style="color:orange;"><div class="i-ri-rss-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&amp;noverify=0" title="QQ 1848177368" aria-label="QQ 1848177368" target="_blank" style="color:#12B7F5;"><div class="i-ri-qq-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="http://music.163.com/m/user/home?id=550725539" title="网易云音乐" aria-label="网易云音乐" target="_blank" style="color:#C20C0C;"><div class="i-ri-netease-cloud-music-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://space.bilibili.com/389049232" title="哔哩哔哩" aria-label="哔哩哔哩" target="_blank" style="color:#FF8EB3;"><div class="i-ri-bilibili-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="mailto:Masle04@outlook.com" title="E-Mail" aria-label="E-Mail" target="_blank" style="color:#8E71C1;"><div class="i-ri-mail-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://www.travellings.cn/go.html" title="Travelling" aria-label="Travelling" target="_blank" style="color:var(--va-c-text);"><div class="i-ri-train-line icon" aria-hidden="true"></div></a><!--]--></div><!--]--><!--[--><div class="yun-gradient-line my-3"></div><div class="yun-sidebar-links links flex-center flex-wrap gap-1" data-v-340ed87f><!--[--><a href="/links/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="我的小伙伴们" aria-label="我的小伙伴们" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-open-arm-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><a href="/sub/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="博客订阅及留言板" aria-label="博客订阅及留言板" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-notification-2-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><!--]--></div><!--]--><!--]--></div><!----></div><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--]--><!--]--></div><!----><main class="yun-main lt-md:w-full" flex="~ center"><!--[--><div class="content w-full md:w-3xl lg:w-2xl xl:w-2xl 2xl:w-4xl" flex="~ col grow" p="lt-md:0"><div class="yun-card flex-center overflow-hidden yun-main-card has-post-status" flex="col" min-h="100px" bg="$va-c-bg-light" m="0" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="yun-reading-actions"><div data-yun-author-note-actions></div><!----></div><div class="mt-8 mb-4"><!--[--><header class="post-header" data-v-c4f6c6d4><h1 class="post-title flex-center" p="2" text="center" font="serif bold" style="color:" data-v-c4f6c6d4><!--v-if--><span inline-flex class="leading-none" data-yun-vt-page-title="/posts/essay/set-up-forum" data-v-c4f6c6d4>一个论坛的诞生</span></h1></header><!--]--></div><!--[--><!--[--><!--[--><!--[--><!--[--><div class="post-status-icons"><!--[--><!--[--><!--[--><span data-state="closed" data-grace-area-trigger class="post-status-bookmark is-hide" tabindex="0" role="img" aria-label="隐藏文章"><span class="i-ri-eye-off-line" aria-hidden="true"></span></span><!--v-if--><!--]--><!--]--><!--]--></div><!--]--><div flex="~ center" text="sm" class="post-meta-col post-meta gap-4"><div class="post-time flex items-center gap-4"><span class="posted-time inline-flex-center gap-1" title="发表于2021-10-31 00:00:00"><div class="inline-block" i-ri-calendar-line></div><time class="op-80">2021-10-31</time></span><!----></div><!--[--><span id="busuanzi_container_page_pv"> 本文总阅读量 <span id="busuanzi_value_page_pv"></span> 次 </span><!--]--><div class="inline-flex-center gap-4"><div class="inline-flex-center post-counter gap-4"><span class="word-count inline-flex-center gap-1" title="本文字数"><div class="inline-block" i-ri-file-word-line></div><span class="op-80">753</span></span><span class="reading-time inline-flex-center gap-1" title="阅读时长"><div i-ri-timer-line></div><time class="op-80">3m</time></span></div><div class="inline-flex gap-4" text="sm" h="5"><!----><!----></div><!----><!----></div></div><!--]--><!----><div class="inline-flex mt-2" text="sm" py="1"><a href="/categories?category=%E7%AB%99%E9%95%BF%E7%9A%84%E5%B0%8F%E9%9A%8F%E5%BF%83" class="yun-post-badge post-category inline-flex-center text-xs" px-2 h="7" border rounded-full><div m="x-1" inline-flex i-ri-folder-2-line></div><span>站长的小随心</span></a><span mx="2"></span><div class="post-tags inline-flex" items="center" gap="1" flex="wrap 1" justify="end"><!--[--><a href="/tags/?tag=Hexo" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>Hexo</span></a><a href="/tags/?tag=%E8%AE%BA%E5%9D%9B" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>论坛</span></a><a href="/tags/?tag=%E5%88%86%E4%BA%AB" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>分享</span></a><!--]--></div></div><!--]--><!--]--><!--]--><div p="x-4 b-8" class="sm:px-6 md:px-10 lg:px-12 2xl:px-16" w="full"><!--[--><!--]--><!--[--><!-- <Transition appear> --><article class="markdown-body"><!--[--><!----><!----><!--[--><!--]--><!--[--><blockquote><p>其实我一开始并不是想搭建一个论坛，只是想实现一些我在本站不方便实现的功能。 不过好像那样有点大材小用了，但是我发现了他可以作为一个<s>论坛</s>。</p></blockquote><!-- more --><blockquote><p>随着时间推移慢慢觉得这个中转站对于我好像有点多余了，如果你想接手这个中转站,欢迎你联系我。我双手奉上QWQ</p></blockquote><ul><li>说是这么说，但是他实际意义上其实不算是一个论坛吧。只能算得上是一个中转站，因为观看文章最终还是会跳转到文章的原来的链接。</li><li>由于我还在上面放了各种在个人站可能不想添加的功能，所以我暂且把它叫做“功能站”吧。</li></ul><h2 id="建立" tabindex="-1">建立 <a class="header-anchor" href="#建立" aria-label="Permalink to &quot;建立&quot;">​</a></h2><p>在上个星期，我想要建立个可以实时发表说说的页面，然后我就一直在网上找,最终找到了<a href="https://artitalk.js.org/" target="_blank" rel="noreferrer">Artitalk</a>这个项目。 我尝试着将他配置到博客，最终因为Artitalk和yun主题没有相互适配，所以发生了一些bug。 虽然Artitalk作者已经很耐心的帮我解决，但是还是有一些小瑕疵。具体效果你可以<a href="https://masle.top/shuoshuo" target="_blank" rel="noreferrer">点击跳转</a>。现在的问题就是表情还是会有被拉伸的感觉</p><p>然后我就在Artitalk的适配主题里面有Volantis主题，而且我看效果还挺不错，（<s>有各种我喜欢的花里胡哨</s>）就想着干脆直接部署一个专门来发说说的主题。 结果慢慢的就变成了现在这个样子 <a class="hty-button hty-button--raised" target="_blank" rel="noopener" href="https://volantis.masle.top/" style="background-color:Lavender;">前往功能站</a></p><h2 id="计划" tabindex="-1">计划 <a class="header-anchor" href="#计划" aria-label="Permalink to &quot;计划&quot;">​</a></h2><p>既然如此，那现在应该确定下功能站应该用来干什么。</p><ul><li>作为<s>小型论坛</s>（文章中转站），你可以向我投稿你的文章。具体方式可以前往功能站观看：<a href="https://volantis.masle.top/" target="_blank" rel="noreferrer">点击跳转</a></li><li>放置各种在个人站不想放置的功能，主要是因为不想让个人站显得过于臃肿。例如：新冠疫情实时地图、说说等。<s>好像也没什么了</s>，总之就是之后可能会慢慢扩展。</li></ul><p>噢对了，全局音乐播放器和弹窗提醒以及右键菜单，这都是我个人站不想使用的功能。这些都会在功能站中使用。</p><h2 id="后言" tabindex="-1">后言 <a class="header-anchor" href="#后言" aria-label="Permalink to &quot;后言&quot;">​</a></h2><p>功能站可能有些地方还有些问题，如果你有什么提议。 你可以通过下方评论区或者前往<a href="https://volantis.masle.top/blog/message.html" target="_blank" rel="noreferrer">留言板</a>进行留言。 我会积极采纳大家的意见。</p><hr><p>侧边栏的小飞机就是前往功能站的入口！！</p><blockquote><p>如果你有文章，要记得找我托管啊喂！</p></blockquote><!--]--><!--]--><!----><!----></article><!-- </Transition> --><!--]--><!--[--><!--[--><!--[--><!----><ul class="post-copyright" m="y-4"><li class="post-copyright-author"><strong>本文作者：</strong><span>Masle</span></li><li class="post-copyright-link"><strong>本文链接：</strong><a href="https://masle.top/posts/essay/set-up-forum" target="_blank" rel="noopener noreferrer" title="本文链接">https://masle.top/posts/essay/set-up-forum</a></li><li class="post-copyright-license"><strong>版权声明：</strong><span>本博客所有文章除特别声明外，均默认采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" target="_blank" rel="noopener" title="CC BY-NC-SA 4.0 ">CC BY-NC-SA</a> 许可协议。</span></li></ul><!--]--><!--]--><!--]--></div><!--]--></div><!----></div><!--[--><!--]--><!--[--><nav class="post-nav" aria-label="文章导航"><div class="post-nav-item"><!----></div><div class="post-nav-item"><a href="/posts/share/introduction" class="post-nav-link post-nav-next" title="博客游览指南"><span class="title">博客游览指南</span><span class="icon i-ri-arrow-right-s-line" aria-hidden="true"></span></a></div></nav><!--]--><!--[--><!--]--><!--[--><div class="yun-card flex-center overflow-hidden comment yun-comment sm:p-6 lg:px-12 xl:px-16" flex="col" min-h="100px" bg="$va-c-bg-light" w="full" p="4" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="w-full"><!----></div><!--]--></div><!----></div><!--]--><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--[--><!--]--><!--[--><!--]--></div><!--]--></main><!--[--><!----><!----><!----><!--]--><!--]--><!--[--><!----><!----><!--]--></div><footer flex="~ col" class="relative yun-footer va-footer px-4 py-4 pt-0 text-$va-c-text-light w-full mt-14" bg="white dark:$va-c-bg-soft" text="center sm"><div class="yun-cloud absolute top--10 left-0 right-0"><svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" fill="var(--yun-c-cloud)"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="48" y="0"></use><use xlink:href="#gentle-wave" x="48" y="3"></use><use xlink:href="#gentle-wave" x="48" y="5"></use><use xlink:href="#gentle-wave" x="48" y="7"></use></g></svg></div><!----><div class="copyright flex justify-center items-center gap-2" p="1"><span> © <!--[-->2021 - <!--]--> 2026</span><a class="animate-pulse inline-flex" href="https://www.yunyoujun.cn/sponsors/" target="_blank" title="Sponsor YunYouJun"><div class="i-ri-cloud-line"></div></a><span>Masle</span></div><div class="powered" m="2"><span>由 <a href="https://github.com/YunYouJun/valaxy.git" target="_blank" rel="noopener">Valaxy</a> <span class="op-60">v1.7.1</span> 驱动</span><span mx-1>|</span><span><span>主题</span><span mx-1>-</span><a href="https://github.com/YunYouJun/valaxy.git" title="valaxy-theme-yun" target="_blank">Yun</a><span class="ml-1 op-60">v1.7.1</span></span></div><!--[--><!-- 自定义页脚内容 --><div>本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</div><div>本站访客数 <span id="busuanzi_value_site_uv"></span> 人次</div><!--]--><div class="yun-footer-gradient"></div></footer></div><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerIntroPlaying":false,"bannerAnimationDone":false},"routerStore":{},"app":{"showLoading":true},"site":{}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://masle.top/#identity","@type":"Person","name":"Masle","url":"https://masle.top/","image":{"@id":"https://masle.top/posts/essay/set-up-forum#/schema/image/1"},"sameAs":["https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&noverify=0","http://music.163.com/m/user/home?id=550725539","https://space.bilibili.com/389049232","https://www.travellings.cn/go.html"]},{"@id":"https://masle.top/#website","@type":"WebSite","description":"一起向着未来奔跑和冒险吧","inLanguage":"zh-CN","name":"Masle的小客栈","url":"https://masle.top/","publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/essay/set-up-forum#webpage","@type":"WebPage","dateModified":"2021-10-31T00:00:00.000Z","datePublished":"2021-10-31T00:00:00.000Z","description":"其实我一开始并不是想搭建一个论坛，只是想实现一些我在本站不方便实现的功能。 不过好像那样有点大材小用了，但是我发现了他可以作为一个论坛。","name":"一个论坛的诞生","url":"https://masle.top/posts/essay/set-up-forum","breadcrumb":{"@id":"https://masle.top/posts/essay/set-up-forum#breadcrumb"},"isPartOf":{"@id":"https://masle.top/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://masle.top/posts/essay/set-up-forum"]}]},{"@id":"https://masle.top/posts/essay/set-up-forum#article","dateModified":"2021-10-31T00:00:00.000Z","datePublished":"2021-10-31T00:00:00.000Z","description":"其实我一开始并不是想搭建一个论坛，只是想实现一些我在本站不方便实现的功能。 不过好像那样有点大材小用了，但是我发现了他可以作为一个论坛。","headline":"一个论坛的诞生","inLanguage":"zh-CN","url":"https://masle.top/posts/essay/set-up-forum","@type":["Article","BlogPosting"],"author":{"@id":"https://masle.top/#identity"},"isPartOf":{"@id":"https://masle.top/posts/essay/set-up-forum#webpage"},"mainEntityOfPage":{"@id":"https://masle.top/posts/essay/set-up-forum#webpage"},"publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/essay/set-up-forum#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Masle的小客栈","item":"https://masle.top/","position":1},{"@type":"ListItem","name":"Posts","item":"https://masle.top/posts/","position":2},{"@type":"ListItem","name":"一个论坛的诞生","item":"https://masle.top/posts/essay/set-up-forum","position":3}]},{"@id":"https://masle.top/posts/essay/set-up-forum#/schema/image/1","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg"}]}</script>
+  <div id="valaxy-teleports"></div>
+  
+</body>
+</html>

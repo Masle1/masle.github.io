@@ -1,0 +1,1 @@
+import{D as e,K as t,Z as n,y as r}from"./framework.B-sT-kZ7.js";import"./client.K2mB9bS_.js";import{n as i,r as a,t as o}from"./addons.CrgFJYA4.js";var s=e({__name:`YunArtalk`,setup(e){return a(o)||i(o).useArtalkWithOptions?.(),(e,i)=>{let a=n(`ArtalkClient`);return t(),r(a)}}});export{s as default};

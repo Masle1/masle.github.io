@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{margin:0;opacity:0!important}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  var observer = new MutationObserver(check);
+  var timer = maxDuration ? setTimeout(reveal, maxDuration) : void 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    observer.disconnect();
+    clearTimeout(timer);
+    document.removeEventListener("load", check, true);
+    removeEventListener("load", reveal);
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    if (!document.body) return;
+    var links = document.head.querySelectorAll('link[rel~="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      if (!link.disabled && !link.sheet) return;
+    }
+    reveal();
+  }
+  observer.observe(document.documentElement, { childList: true });
+  observer.observe(document.head, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["media", "rel", "disabled"]
+  });
+  document.addEventListener("load", check, true);
+  addEventListener("load", reveal);
+})(5000)</script>
+    <script>
+    (function() {
+      var fallback = "zh-CN";
+      var supported = ["zh-CN", "en"];
+      var stored = '';
+      try { stored = localStorage.getItem('valaxy-locale') || ''; } catch (e) {}
+      var normalized = stored.trim().toLowerCase();
+      var matched = supported.find(function(lang) { return lang.toLowerCase() === normalized; });
+      document.documentElement.setAttribute('lang', matched || fallback);
+    })();
+    </script>
+    
+  <script type="module" crossorigin src="/assets/index.BFHc4cUz.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.B-sT-kZ7.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.BIq5bKGu.js">
+  <link rel="modulepreload" crossorigin href="/assets/dist.DgAyhB0d.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.BtbtbAvF.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.B60lQs3H.js">
+  <link rel="modulepreload" crossorigin href="/assets/vue.BT5UveGE.B7gfdAqw.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.CLqvhOZf.js">
+  <link rel="modulepreload" crossorigin href="/assets/client.K2mB9bS_.js">
+  <link rel="modulepreload" crossorigin href="/assets/module.Dghhedrs.js">
+  <link rel="modulepreload" crossorigin href="/assets/composables.DYkIY05D.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+  <link rel="modulepreload" crossorigin href="/assets/utils.Dfli6ys4.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+  <link rel="modulepreload" crossorigin href="/assets/sanitize.DgVZ_sV9.js">
+  <link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+  <link rel="modulepreload" crossorigin href="/assets/Primitive.3GDtowCH.js">
+  <link rel="modulepreload" crossorigin href="/assets/Teleport.BRa1Fu5a.js">
+  <link rel="modulepreload" crossorigin href="/assets/useForwardProps.BlITAEU3.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.B1y9exGg.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.CoM5tMve.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.2BhPXv4X.css">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+<link rel="modulepreload" crossorigin href="/assets/404.ubAt9m_3.js">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masle的小客栈</title>
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="一起向着未来奔跑和冒险吧">
+<meta property="og:description" content="一起向着未来奔跑和冒险吧">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="Masle的小客栈">
+<meta property="og:title" content="Masle的小客栈">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://masle.top/404">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:description" content="一起向着未来奔跑和冒险吧">
+<meta name="twitter:title" content="Masle的小客栈">
+<link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png" type="image/png">
+<meta name="generator" content="Valaxy 1.7.1">
+<meta name="robots" content="noindex">
+<link rel="alternate" type="application/rss+xml" title="Masle的小客栈" href="https://masle.top/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Masle的小客栈" href="https://masle.top/atom.xml">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu is-nimbo-nav z-$yun-z-nav-menu fixed bg-transparent" data-v-b3c365ba><!--  --><div class="inline-flex justify-start items-center flex-1 gap-1" data-v-b3c365ba><button type="button" class="vt-hamburger menu-btn sidebar-toggle yun-action-btn leading-4 lg:hidden!" aria-label="mobile navigation" aria-expanded="false" z="$yun-z-menu-btn" data-v-b3c365ba><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="首页" title="首页" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-home-4-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><div class="hidden lg:contents" data-v-b3c365ba><!--[--><a href="/posts/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="menu.posts" title="menu.posts" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-article-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/links/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="我的小伙伴们" title="我的小伙伴们" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-open-arm-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/sub/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="博客订阅及留言板" title="博客订阅及留言板" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-notification-2-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-b3c365ba><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-b3c365ba><!----><span class="font-light truncate">Masle的小客栈</span></div></div><div class="inline-flex justify-end items-center flex-1 gap-1" data-v-b3c365ba><!-- <template v-if="!app.isMobile && themeConfig.nav">
+        <template v-for="item in themeConfig.nav" :key="item.text">
+          <AppLink
+            v-if="'link' in item"
+            :to="item.link"
+            class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+            inline-flex cursor="pointer"
+            hover="bg-white/80 dark:bg-black/80"
+            z="$yun-z-menu-btn"
+          >
+            {{ item.text }}
+          </AppLink>
+          <template v-else-if="'items' in item" />
+        </template>
+      </template> --><button type="button" class="yun-action-btn hidden sm:inline-flex" title="切换语言" aria-label="切换语言" data-v-b3c365ba><div i-ri-translate class="transition transform" aria-hidden="true"></div></button><button type="button" class="yun-action-btn yun-toggle-dark" title="切换深色模式" aria-label="切换深色模式" data-v-b3c365ba><div i="ri-sun-line dark:ri-moon-line" aria-hidden="true"></div></button><!--[--><button type="button" class="yun-search-btn yun-action-btn popup-trigger" title="搜索" aria-label="搜索" aria-expanded="false"><svg class="yun-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="yun-search-icon-lens" cx="10.5" cy="10.5" r="7.5" transform="rotate(45 10.5 10.5)"></circle><line class="yun-search-icon-handle" x1="19" y1="19" x2="5" y2="5"></line><line class="yun-search-icon-cross" x1="19" y1="5" x2="5" y2="19"></line></svg></button><!----><!--]--></div></div><!--[--><!----><!----><!--]--><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><button type="button" class="back-to-top yun-icon-btn" aria-label="回到顶部" title="回到顶部" tabindex="-1" aria-hidden="true" style=""><div class="back-to-top-arrow" i-ri-arrow-up-s-line aria-hidden="true"></div></button><!--]--><!--[--><!--]--><!----><!--]--><main class="yun-404 va-main w-full min-h-screen" text="center" flex="~ col" justify="center" items="center" data-v-748ba988><div class="yun-404-line top" data-v-748ba988></div><h1 class="yun-404-code" aria-label="404" data-v-748ba988><!--[--><span class="yun-404-char" style="--char-index:0;" aria-hidden="true" data-v-748ba988>4</span><span class="yun-404-char" style="--char-index:1;" aria-hidden="true" data-v-748ba988>0</span><span class="yun-404-char" style="--char-index:2;" aria-hidden="true" data-v-748ba988>4</span><!--]--></h1><div class="yun-404-line bottom" data-v-748ba988></div><p class="yun-404-title yun-404-fade" data-v-748ba988>页面不存在</p><code class="yun-404-path yun-404-fade" data-v-748ba988></code><div class="yun-404-actions yun-404-fade" flex="~ wrap" justify="center" items="center" gap="3" data-v-748ba988><button class="btn rounded-full" p="x-6 y-2" text="sm" title="返回" data-v-748ba988>返回</button><!-- a 元素自带 text 属性，不能用 attributify 的 text="sm" --><!----></div></main><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerIntroPlaying":false,"bannerAnimationDone":false},"routerStore":{},"app":{"showLoading":true}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://masle.top/#identity","@type":"Person","name":"Masle","url":"https://masle.top/","image":{"@id":"https://masle.top/404#/schema/image/1"},"sameAs":["https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&noverify=0","http://music.163.com/m/user/home?id=550725539","https://space.bilibili.com/389049232","https://www.travellings.cn/go.html"]},{"@id":"https://masle.top/#website","@type":"WebSite","description":"一起向着未来奔跑和冒险吧","inLanguage":"zh-CN","name":"Masle的小客栈","url":"https://masle.top/","publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/404#webpage","@type":"WebPage","dateModified":"2026-12-22T12:11:58.000Z","datePublished":"2026-12-22T12:11:58.000Z","description":"一起向着未来奔跑和冒险吧","name":"Masle的小客栈","url":"https://masle.top/404","isPartOf":{"@id":"https://masle.top/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://masle.top/404"]}]},{"@id":"https://masle.top/404#/schema/image/1","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg"}]}</script>
+  <div id="valaxy-teleports"></div>
+  
+</body>
+</html>

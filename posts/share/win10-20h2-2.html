@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{margin:0;opacity:0!important}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  var observer = new MutationObserver(check);
+  var timer = maxDuration ? setTimeout(reveal, maxDuration) : void 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    observer.disconnect();
+    clearTimeout(timer);
+    document.removeEventListener("load", check, true);
+    removeEventListener("load", reveal);
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    if (!document.body) return;
+    var links = document.head.querySelectorAll('link[rel~="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      if (!link.disabled && !link.sheet) return;
+    }
+    reveal();
+  }
+  observer.observe(document.documentElement, { childList: true });
+  observer.observe(document.head, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["media", "rel", "disabled"]
+  });
+  document.addEventListener("load", check, true);
+  addEventListener("load", reveal);
+})(5000)</script>
+    <script>
+    (function() {
+      var fallback = "zh-CN";
+      var supported = ["zh-CN", "en"];
+      var stored = '';
+      try { stored = localStorage.getItem('valaxy-locale') || ''; } catch (e) {}
+      var normalized = stored.trim().toLowerCase();
+      var matched = supported.find(function(lang) { return lang.toLowerCase() === normalized; });
+      document.documentElement.setAttribute('lang', matched || fallback);
+    })();
+    </script>
+    
+  <script type="module" crossorigin src="/assets/index.BFHc4cUz.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.B-sT-kZ7.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.BIq5bKGu.js">
+  <link rel="modulepreload" crossorigin href="/assets/dist.DgAyhB0d.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.BtbtbAvF.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.B60lQs3H.js">
+  <link rel="modulepreload" crossorigin href="/assets/vue.BT5UveGE.B7gfdAqw.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.CLqvhOZf.js">
+  <link rel="modulepreload" crossorigin href="/assets/client.K2mB9bS_.js">
+  <link rel="modulepreload" crossorigin href="/assets/module.Dghhedrs.js">
+  <link rel="modulepreload" crossorigin href="/assets/composables.DYkIY05D.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+  <link rel="modulepreload" crossorigin href="/assets/utils.Dfli6ys4.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+  <link rel="modulepreload" crossorigin href="/assets/sanitize.DgVZ_sV9.js">
+  <link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+  <link rel="modulepreload" crossorigin href="/assets/Primitive.3GDtowCH.js">
+  <link rel="modulepreload" crossorigin href="/assets/Teleport.BRa1Fu5a.js">
+  <link rel="modulepreload" crossorigin href="/assets/useForwardProps.BlITAEU3.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.B1y9exGg.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.CoM5tMve.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.2BhPXv4X.css">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="modulepreload" crossorigin href="/assets/AppLink.FntVo_dP.js">
+<link rel="modulepreload" crossorigin href="/assets/post.DOhYolYU.js">
+<link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.Hsi5BO-d.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCard.Jj7dJy39.js">
+<link rel="modulepreload" crossorigin href="/assets/YunAdBoard.CDmilwtq.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCollectionMobile.CCuSPRwe.js">
+<link rel="modulepreload" crossorigin href="/assets/win10-20h2-2.C3P_IsF0.js">
+<link rel="modulepreload" crossorigin href="/assets/ValaxyMain.DOunL6zO.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPageHeader.j0ZbMxrG.js">
+<link rel="modulepreload" crossorigin href="/assets/localMenu.DGHUFyLd.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPostMeta.ChaCErH4.js">
+<link rel="modulepreload" crossorigin href="/assets/YunComment.Bnn1GBbM.js">
+<link rel="modulepreload" crossorigin href="/assets/YunOverlay.z7dvsrok.js">
+<link rel="modulepreload" crossorigin href="/assets/YunFooter.DVJl8PYN.js">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>win10精简版纯净系统 专业版20h2 第二篇 - Masle的小客栈</title>
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="由于是从上一篇文章的系统改进而来的，所以大部分内容会和上一篇文章一样。上一篇文章的传送门：巴拉拉小魔仙，传送！ 这篇文章就主要讲一下新封装的系统对于上篇系统的区别。">
+<meta property="og:description" content="由于是从上一篇文章的系统改进而来的，所以大部分内容会和上一篇文章一样。上一篇文章的传送门：巴拉拉小魔仙，传送！ 这篇文章就主要讲一下新封装的系统对于上篇系统的区别。">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="Masle的小客栈">
+<meta property="og:title" content="win10精简版纯净系统 专业版20h2 第二篇">
+<meta property="og:image" content="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png">
+<meta property="og:image:alt" content="win10精简版纯净系统 专业版20h2 第二篇">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://masle.top/posts/share/win10-20h2-2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="由于是从上一篇文章的系统改进而来的，所以大部分内容会和上一篇文章一样。上一篇文章的传送门：巴拉拉小魔仙，传送！ 这篇文章就主要讲一下新封装的系统对于上篇系统的区别。">
+<meta name="twitter:image" content="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png">
+<meta name="twitter:title" content="win10精简版纯净系统 专业版20h2 第二篇">
+<link rel="icon" href="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/favicon.png" type="image/png">
+<meta name="generator" content="Valaxy 1.7.1">
+<link rel="alternate" type="application/rss+xml" title="Masle的小客栈" href="https://masle.top/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Masle的小客栈" href="https://masle.top/atom.xml">
+<link rel="canonical" href="https://masle.top/posts/share/win10-20h2-2">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu is-nimbo-nav z-$yun-z-nav-menu fixed bg-transparent" data-v-b3c365ba><!--  --><div class="inline-flex justify-start items-center flex-1 gap-1" data-v-b3c365ba><button type="button" class="vt-hamburger menu-btn sidebar-toggle yun-action-btn leading-4 lg:hidden!" aria-label="mobile navigation" aria-expanded="false" z="$yun-z-menu-btn" data-v-b3c365ba><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="首页" title="首页" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-home-4-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><div class="hidden lg:contents" data-v-b3c365ba><!--[--><a href="/posts/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="menu.posts" title="menu.posts" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-article-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/links/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="我的小伙伴们" title="我的小伙伴们" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-open-arm-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><a href="/sub/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="博客订阅及留言板" title="博客订阅及留言板" data-v-b3c365ba data-v-c4c2573e><!--[--><div class="i-ri-notification-2-line" aria-hidden="true" data-v-c4c2573e></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-b3c365ba><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-b3c365ba><!----><span class="font-light truncate">Masle的小客栈</span></div></div><div class="inline-flex justify-end items-center flex-1 gap-1" data-v-b3c365ba><!-- <template v-if="!app.isMobile && themeConfig.nav">
+        <template v-for="item in themeConfig.nav" :key="item.text">
+          <AppLink
+            v-if="'link' in item"
+            :to="item.link"
+            class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+            inline-flex cursor="pointer"
+            hover="bg-white/80 dark:bg-black/80"
+            z="$yun-z-menu-btn"
+          >
+            {{ item.text }}
+          </AppLink>
+          <template v-else-if="'items' in item" />
+        </template>
+      </template> --><button type="button" class="yun-action-btn hidden sm:inline-flex" title="切换语言" aria-label="切换语言" data-v-b3c365ba><div i-ri-translate class="transition transform" aria-hidden="true"></div></button><button type="button" class="yun-action-btn yun-toggle-dark" title="切换深色模式" aria-label="切换深色模式" data-v-b3c365ba><div i="ri-sun-line dark:ri-moon-line" aria-hidden="true"></div></button><!--[--><button type="button" class="yun-search-btn yun-action-btn popup-trigger" title="搜索" aria-label="搜索" aria-expanded="false"><svg class="yun-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="yun-search-icon-lens" cx="10.5" cy="10.5" r="7.5" transform="rotate(45 10.5 10.5)"></circle><line class="yun-search-icon-handle" x1="19" y1="19" x2="5" y2="5"></line><line class="yun-search-icon-cross" x1="19" y1="5" x2="5" y2="19"></line></svg></button><!----><!--]--></div></div><!--[--><!----><!----><!--]--><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><button type="button" class="back-to-top yun-icon-btn" aria-label="回到顶部" title="回到顶部" tabindex="-1" aria-hidden="true" style=""><div class="back-to-top-arrow" i-ri-arrow-up-s-line aria-hidden="true"></div></button><!--]--><!--[--><!--]--><!----><!--]--><div class="min-h-screen flex flex-col"><!----><div class="mt-12 md:mt-24 yun-layout-wrapper-content yun-layout-wrapper__content"><!--[--><div class="yun-layout-left gap-4 sticky top-$yun-margin-top w-80"><!--[--><!--[--><div class="yun-card flex-center overflow-hidden p-4 min-h-sm" flex="~ col gap-1" min-h="100px" bg="$va-c-bg-light" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="site-info gap-1 items-center text-center" flex="~ col" p="t-8"><a href="/about" class="site-author-avatar inline-flex-center"><div class="relative yun-author-avatar"><div class="absolute size-full avatar-bg bg-image-$yun-home-hero-image-background-image filter-blur-2xl op-30"></div><img class="rounded-full size-full bg-white dark:bg-white/20 p-1 m-0 absolute" src="https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg" alt="avatar" width="100" height="100" fetchpriority="high"><span class="has-message site-author-status absolute"><span class="site-author-status-emoji">🌞</span><span class="site-author-status-msg-wrap"><span class="site-author-status-msg">Every cloud has a silver lining.</span></span></span></div></a><a href="/about" class="site-author-name font-black font-serif text-$va-c-text op-80 hover:op-100 flex-center">Masle</a><a href="/about/site" class="site-name text-lg leading-loose">Masle的小客栈</a><p class="site-subtitle block op-70" text="xs">Every cloud has a silver lining.</p><div class="site-description">一起向着未来奔跑和冒险吧</div></div><div class="yun-gradient-line my-3"></div><nav class="site-nav has-hover-pill" text-xl><span class="site-nav-hover-pill" style="width:0px;height:0px;transform:translate3d(0px, 0px, 0);" aria-hidden="true"></span><a href="/archives/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="归档" aria-label="归档"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-archive-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-archive-fill" aria-hidden="true"></div><span class="text-xs">归档</span></div><span class="count text-base">15</span></a><a href="/categories/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="分类" aria-label="分类"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-folder-2-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-folder-2-fill" aria-hidden="true"></div><span class="text-xs">分类</span></div><span class="count text-base">4</span></a><a href="/tags/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="标签" aria-label="标签"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-price-tag-3-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-price-tag-3-fill" aria-hidden="true"></div><span class="text-xs">标签</span></div><span class="count text-base">18</span></a></nav><!--[--><div class="yun-gradient-line my-3"></div><div class="links-of-author"><!--[--><a class="links-of-author-item yun-icon-btn" rel="noopener" href="/atom.xml" title="Atom" aria-label="Atom" target="_blank" style="color:orange;"><div class="i-ri-rss-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&amp;noverify=0" title="QQ 1848177368" aria-label="QQ 1848177368" target="_blank" style="color:#12B7F5;"><div class="i-ri-qq-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="http://music.163.com/m/user/home?id=550725539" title="网易云音乐" aria-label="网易云音乐" target="_blank" style="color:#C20C0C;"><div class="i-ri-netease-cloud-music-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://space.bilibili.com/389049232" title="哔哩哔哩" aria-label="哔哩哔哩" target="_blank" style="color:#FF8EB3;"><div class="i-ri-bilibili-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="mailto:Masle04@outlook.com" title="E-Mail" aria-label="E-Mail" target="_blank" style="color:#8E71C1;"><div class="i-ri-mail-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://www.travellings.cn/go.html" title="Travelling" aria-label="Travelling" target="_blank" style="color:var(--va-c-text);"><div class="i-ri-train-line icon" aria-hidden="true"></div></a><!--]--></div><!--]--><!--[--><div class="yun-gradient-line my-3"></div><div class="yun-sidebar-links links flex-center flex-wrap gap-1" data-v-340ed87f><!--[--><a href="/links/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="我的小伙伴们" aria-label="我的小伙伴们" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-open-arm-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><a href="/sub/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="博客订阅及留言板" aria-label="博客订阅及留言板" style="--yun-sidebar-link-accent:dodgerblue;" data-v-340ed87f><!--[--><div class="i-ri-notification-2-line icon" aria-hidden="true" data-v-340ed87f></div><!--]--></a><!--]--></div><!--]--><!--]--></div><!----></div><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--]--><!--]--></div><!----><main class="yun-main lt-md:w-full" flex="~ center"><!--[--><div class="content w-full md:w-3xl lg:w-2xl xl:w-2xl 2xl:w-4xl" flex="~ col grow" p="lt-md:0"><div class="yun-card flex-center overflow-hidden yun-main-card" flex="col" min-h="100px" bg="$va-c-bg-light" m="0" data-v-c6fc646c><div class="valaxy-cover yun-cover h-64 md:h-sm" data-v-c6fc646c data-v-2989fe8f><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png" alt="" class="valaxy-cover-image" width="640" height="360" loading="lazy" data-v-2989fe8f><!----></div><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="yun-reading-actions"><div data-yun-author-note-actions></div><!----></div><div class="mt-8 mb-4"><!--[--><header class="post-header" cover="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png" data-v-c4f6c6d4><h1 class="post-title flex-center" p="2" text="center" font="serif bold" style="color:" data-v-c4f6c6d4><!--v-if--><span inline-flex class="leading-none" data-yun-vt-page-title="/posts/share/win10-20h2-2" data-v-c4f6c6d4>win10精简版纯净系统 专业版20h2 第二篇</span></h1></header><!--]--></div><!--[--><!--[--><!--[--><!--[--><!----><div flex="~ center" text="sm" class="post-meta-col post-meta gap-4"><div class="post-time flex items-center gap-4"><span class="posted-time inline-flex-center gap-1" title="发表于2021-04-24 21:31:16"><div class="inline-block" i-ri-calendar-line></div><time class="op-80">2021-04-24</time></span><span class="edited-time inline-flex-center gap-1" title="更新于2021-10-06 21:31:16"><div i-ri-calendar-2-line></div><time class="op-80">2021-10-06</time></span></div><!--[--><span id="busuanzi_container_page_pv"> 本文总阅读量 <span id="busuanzi_value_page_pv"></span> 次 </span><!--]--><div class="inline-flex-center gap-4"><div class="inline-flex-center post-counter gap-4"><span class="word-count inline-flex-center gap-1" title="本文字数"><div class="inline-block" i-ri-file-word-line></div><span class="op-80">1.1k</span></span><span class="reading-time inline-flex-center gap-1" title="阅读时长"><div i-ri-timer-line></div><time class="op-80">7m</time></span></div><div class="inline-flex gap-4" text="sm" h="5"><!----><!----></div><!----><!----></div></div><!--]--><!----><div class="inline-flex mt-2" text="sm" py="1"><a href="/categories?category=%E7%B3%BB%E7%BB%9F%E5%B0%81%E8%A3%85" class="yun-post-badge post-category inline-flex-center text-xs" px-2 h="7" border rounded-full><div m="x-1" inline-flex i-ri-folder-2-line></div><span>系统封装</span></a><span mx="2"></span><div class="post-tags inline-flex" items="center" gap="1" flex="wrap 1" justify="end"><!--[--><a href="/tags/?tag=win10" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>win10</span></a><a href="/tags/?tag=%E5%88%86%E4%BA%AB" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>分享</span></a><!--]--></div></div><!--]--><!--]--><!--]--><div p="x-4 b-8" class="sm:px-6 md:px-10 lg:px-12 2xl:px-16" w="full"><!--[--><!--]--><!--[--><!-- <Transition appear> --><article class="markdown-body"><!--[--><!----><!----><!--[--><!--]--><!--[--><!-- ![WIN10](https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png) --><blockquote><p>由于是从上一篇文章的系统改进而来的，所以大部分内容会和上一篇文章一样。上一篇文章的传送门：<a href="https://masle.top/share/win10-20h2/" target="_blank" rel="noreferrer">巴拉拉小魔仙，传送！</a> 这篇文章就主要讲一下新封装的系统对于上篇系统的区别。</p></blockquote><!-- more --><h2 id="文章说明" tabindex="-1">文章说明 <a class="header-anchor" href="#文章说明" aria-label="Permalink to &quot;文章说明&quot;">​</a></h2><p>由于是从上一篇文章的系统改进而来的，所以大部分内容会和上一篇文章一样。上一篇文章的传送门：<a href="https://masle.top/share/win10-20h2/" target="_blank" rel="noreferrer">巴拉拉小魔仙，传送！</a> 这篇文章就主要讲一下新封装的系统对于上篇系统的区别。</p><h2 id="系统区别" tabindex="-1">系统区别 <a class="header-anchor" href="#系统区别" aria-label="Permalink to &quot;系统区别&quot;">​</a></h2><div class="info"><blockquote><ol><li>将内置的软件potplayer和bandzip以及桌面以及下载等各项用户文件夹重新转移回系统盘，这是为了电脑只有一个分区的人能够正常使用电脑。</li></ol></blockquote><ol start="2"><li>将部署过程中的万能驱动去除了，大幅度减少了镜像的储存大小。</li><li>将StartIsBack的中置任务栏取消，并且使用了动态透明任务栏，使用起来更加舒适</li><li>系统无部署激活，桌面放有工具，可以联网后右键管理员运行 个别用户如果需要将用户文件夹转移出来，可以在安装完系统后自行转移 其余内容与上篇文章基本一致。</li></ol></div><h2 id="动态任务栏使用教程" tabindex="-1">动态任务栏使用教程 <a class="header-anchor" href="#动态任务栏使用教程" aria-label="Permalink to &quot;动态任务栏使用教程&quot;">​</a></h2><p>这个教程是写给上一篇文章带万能驱动版的的系统，使用本篇文章的无万能驱动版可以无视这个教程。由于当时封装时手残，多勾选了个自定义任务栏颜色，导致动态任务栏无法实现。所以来讲一下如何设置动态任务栏。StartlsBack的路径是C:\Program Files (x86)\StartIsBack 设置步骤详细看图! <img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/startlsback%E5%8A%A8%E6%80%81%E4%BB%BB%E5%8A%A1%E6%A0%8F%E6%95%99%E7%A8%8B1.png" alt="教程1"><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E5%8A%A8%E6%80%81%E4%BB%BB%E5%8A%A1%E6%A0%8F%E6%95%99%E7%A8%8B2.png" alt="教程2"></p><h2 id="评测视频" tabindex="-1">评测视频 <a class="header-anchor" href="#评测视频" aria-label="Permalink to &quot;评测视频&quot;">​</a></h2><p>感觉bilbil朱半仙的评测视频-0-</p><div style="position:relative;padding:30% 45%;"><iframe style="position:absolute;width:100%;height:100%;left:0;top:0;" src="https://player.bilibili.com/player.html?cid=328989925&amp;aid=247772916&amp;page=1&amp;as_wide=1&amp;high_quality=1&amp;danmaku=0" frameborder="no" scrolling="no"></iframe></div><h2 id="系统截图" tabindex="-1">系统截图 <a class="header-anchor" href="#系统截图" aria-label="Permalink to &quot;系统截图&quot;">​</a></h2><p><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E8%BF%9B%E5%85%A5%E6%A1%8C%E9%9D%A2.png" alt="进入桌面"><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png" alt="桌面"><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E7%B3%BB%E7%BB%9F%E5%BC%80%E5%A7%8B%E8%8F%9C%E5%8D%95.png" alt="开始菜单"><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF.png" alt="控制面板.png"><img src="https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E7%B3%BB%E7%BB%9F%E9%87%8A%E6%94%BE%E5%8D%A0%E7%94%A8%E7%A9%BA%E9%97%B4.png" alt="系统释放占用空间"></p><h2 id="闲话" tabindex="-1">闲话 <a class="header-anchor" href="#闲话" aria-label="Permalink to &quot;闲话&quot;">​</a></h2><p>这几天在准备期中考试（摸鱼），等期中考试完，会写一篇关于如何用PE安装系统教程。</p><h2 id="下载链接以及免责声明" tabindex="-1">下载链接以及免责声明 <a class="header-anchor" href="#下载链接以及免责声明" aria-label="Permalink to &quot;下载链接以及免责声明&quot;">​</a></h2><p><a href="https://cloud.189.cn/t/jymQrij6NJJv" target="_blank" rel="noreferrer">天翼云盘</a> 访问码9wnx</p><div class="danger"><blockquote><p>免责声明：本系统仅用于进行演示基于万能GHOST的快速部署技术，供装机维护技术人员参考，我们不承担任何技术及版权问题，且不对任何资源负法律责任。所有资源请在下载后24小时内删除。如果您觉得满意，请购买正版！</p></blockquote></div><!--]--><!--]--><!----><!----></article><!-- </Transition> --><!--]--><!--[--><!--[--><!--[--><!----><ul class="post-copyright" m="y-4"><li class="post-copyright-author"><strong>本文作者：</strong><span>Masle</span></li><li class="post-copyright-link"><strong>本文链接：</strong><a href="https://masle.top/posts/share/win10-20h2-2" target="_blank" rel="noopener noreferrer" title="本文链接">https://masle.top/posts/share/win10-20h2-2</a></li><li class="post-copyright-license"><strong>版权声明：</strong><span>本博客所有文章除特别声明外，均默认采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" target="_blank" rel="noopener" title="CC BY-NC-SA 4.0 ">CC BY-NC-SA</a> 许可协议。</span></li></ul><!--]--><!--]--><!--]--></div><!--]--></div><!----></div><!--[--><!--]--><!--[--><nav class="post-nav" aria-label="文章导航"><div class="post-nav-item"><a href="/posts/share/how-to-install-windows-by-pe" class="post-nav-link post-nav-prev" title="关于使用Pe安装系统的图文教程，适用于新手小白"><span class="icon i-ri-arrow-left-s-line" aria-hidden="true"></span><span class="title">关于使用Pe安装系统的图文教程，适用于新手小白</span></a></div><div class="post-nav-item"><a href="/posts/share/win10-20h2" class="post-nav-link post-nav-next" title="win10精简版纯净系统 专业版20h2"><span class="title">win10精简版纯净系统 专业版20h2</span><span class="icon i-ri-arrow-right-s-line" aria-hidden="true"></span></a></div></nav><!--]--><!--[--><!--]--><!--[--><div class="yun-card flex-center overflow-hidden comment yun-comment sm:p-6 lg:px-12 xl:px-16" flex="col" min-h="100px" bg="$va-c-bg-light" w="full" p="4" data-v-c6fc646c><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-c6fc646c><!--[--><div class="w-full"><!----></div><!--]--></div><!----></div><!--]--><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--[--><!--]--><!--[--><!--]--></div><!--]--></main><!--[--><!----><!----><!----><!--]--><!--]--><!--[--><!----><!----><!--]--></div><footer flex="~ col" class="relative yun-footer va-footer px-4 py-4 pt-0 text-$va-c-text-light w-full mt-14" bg="white dark:$va-c-bg-soft" text="center sm"><div class="yun-cloud absolute top--10 left-0 right-0"><svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" fill="var(--yun-c-cloud)"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="48" y="0"></use><use xlink:href="#gentle-wave" x="48" y="3"></use><use xlink:href="#gentle-wave" x="48" y="5"></use><use xlink:href="#gentle-wave" x="48" y="7"></use></g></svg></div><!----><div class="copyright flex justify-center items-center gap-2" p="1"><span> © <!--[-->2021 - <!--]--> 2026</span><a class="animate-pulse inline-flex" href="https://www.yunyoujun.cn/sponsors/" target="_blank" title="Sponsor YunYouJun"><div class="i-ri-cloud-line"></div></a><span>Masle</span></div><div class="powered" m="2"><span>由 <a href="https://github.com/YunYouJun/valaxy.git" target="_blank" rel="noopener">Valaxy</a> <span class="op-60">v1.7.1</span> 驱动</span><span mx-1>|</span><span><span>主题</span><span mx-1>-</span><a href="https://github.com/YunYouJun/valaxy.git" title="valaxy-theme-yun" target="_blank">Yun</a><span class="ml-1 op-60">v1.7.1</span></span></div><!--[--><!-- 自定义页脚内容 --><div>本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</div><div>本站访客数 <span id="busuanzi_value_site_uv"></span> 人次</div><!--]--><div class="yun-footer-gradient"></div></footer></div><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerIntroPlaying":false,"bannerAnimationDone":false},"routerStore":{},"app":{"showLoading":true},"site":{}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://masle.top/#identity","@type":"Person","name":"Masle","url":"https://masle.top/","image":{"@id":"https://masle.top/posts/share/win10-20h2-2#/schema/image/1"},"sameAs":["https://qm.qq.com/cgi-bin/qm/qr?k=Za9jFukCPbkaeCcPEm-v282XOq5PD4fs&noverify=0","http://music.163.com/m/user/home?id=550725539","https://space.bilibili.com/389049232","https://www.travellings.cn/go.html"]},{"@id":"https://masle.top/#website","@type":"WebSite","description":"一起向着未来奔跑和冒险吧","inLanguage":"zh-CN","name":"Masle的小客栈","url":"https://masle.top/","publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/share/win10-20h2-2#webpage","@type":"WebPage","dateModified":"2021-10-06T21:31:16.000Z","datePublished":"2021-04-24T21:31:16.000Z","description":"由于是从上一篇文章的系统改进而来的，所以大部分内容会和上一篇文章一样。上一篇文章的传送门：巴拉拉小魔仙，传送！ 这篇文章就主要讲一下新封装的系统对于上篇系统的区别。","name":"win10精简版纯净系统 专业版20h2 第二篇","url":"https://masle.top/posts/share/win10-20h2-2","breadcrumb":{"@id":"https://masle.top/posts/share/win10-20h2-2#breadcrumb"},"isPartOf":{"@id":"https://masle.top/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://masle.top/posts/share/win10-20h2-2"]}]},{"@id":"https://masle.top/posts/share/win10-20h2-2#article","dateModified":"2021-10-06T21:31:16.000Z","datePublished":"2021-04-24T21:31:16.000Z","description":"由于是从上一篇文章的系统改进而来的，所以大部分内容会和上一篇文章一样。上一篇文章的传送门：巴拉拉小魔仙，传送！ 这篇文章就主要讲一下新封装的系统对于上篇系统的区别。","headline":"win10精简版纯净系统 专业版20h2 第二篇","inLanguage":"zh-CN","thumbnailUrl":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png","url":"https://masle.top/posts/share/win10-20h2-2","@type":["Article","BlogPosting"],"author":{"@id":"https://masle.top/#identity"},"image":{"@id":"https://masle.top/posts/share/win10-20h2-2#/schema/image/2"},"isPartOf":{"@id":"https://masle.top/posts/share/win10-20h2-2#webpage"},"mainEntityOfPage":{"@id":"https://masle.top/posts/share/win10-20h2-2#webpage"},"publisher":{"@id":"https://masle.top/#identity"}},{"@id":"https://masle.top/posts/share/win10-20h2-2#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Masle的小客栈","item":"https://masle.top/","position":1},{"@type":"ListItem","name":"Posts","item":"https://masle.top/posts/","position":2},{"@type":"ListItem","name":"win10精简版纯净系统 专业版20h2 第二篇","item":"https://masle.top/posts/share/win10-20h2-2","position":3}]},{"@id":"https://masle.top/posts/share/win10-20h2-2#/schema/image/1","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/masle.github.io@main/pages/img/Masle.1z.jpg"},{"@id":"https://masle.top/posts/share/win10-20h2-2#/schema/image/2","@type":"ImageObject","contentUrl":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png","inLanguage":"zh-CN","url":"https://testingcf.jsdelivr.net/gh/masle1/p@main/img/win10-20h2-2/%E6%A1%8C%E9%9D%A2.png"}]}</script>
+  <div id="valaxy-teleports"></div>
+  
+</body>
+</html>

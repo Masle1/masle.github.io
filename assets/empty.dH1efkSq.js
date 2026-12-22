@@ -1,0 +1,1 @@
+import{K as e,Z as t,t as n,y as r}from"./framework.B-sT-kZ7.js";var i=n({},[[`render`,function(n,i){let a=t(`RouterView`);return e(),r(a)}]]);export{i as default};
